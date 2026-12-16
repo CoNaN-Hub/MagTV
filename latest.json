@@ -1,0 +1,11 @@
+{
+    "version":  "1.0.8",
+    "notes":  "# MagTV v1.0.8\r\n\r\n- 优化“检查更新”网络路径：优先从 CDN 读取更新清单，GitHub 作为备用源，避免 GitHub Release 重定向造成的长时间等待与超时。\r\n- 保留更新包签名校验与安装前项目保存流程。\r\n\r\nWindows x64 安装包支持覆盖升级。项目与配置沿用已有应用数据。",
+    "pub_date":  "2026-12-16T08:59:13Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVlTQWIwdmNXb3N3V3ZmOXBoeVBxUnBhY080VmdMTGYvejlyWU9YdVErTy8rR2cvYll1QlNmbzhFUVZIbHF5R1dUdDNBK2ZlQkk3cUQrcktGdFg3UVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExNTUzCWZpbGU6TWFnVFZfMS4wLjhfeDY0LXNldHVwLmV4ZQpFaDdOQXdMeWJ1cEtYclZ6amJReHEweWEvZCtmRGlQVTNjYUhmcm4yYkc4YW1iTWZ5aEVuU2hMOEZEWlk2d2c4R1lVVzVrR3dsMnM1QllpWTR5OFNCdz09Cg==",
+                                             "url":  "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.8/MagTV_1.0.8_x64-setup.exe"
+                                         }
+                  }
+}
