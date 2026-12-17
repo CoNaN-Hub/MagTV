@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "notes": "# MagTV v1.0.9\r\n\r\n## 本次更新\r\n\r\n- 完善亮色主题，统一画布、对齐辅助线、节点与连线、工具栏、菜单弹层、设置、项目库和全屏查看的默认态、悬停态与选中态。\r\n- 新增“本地模型”设置，可统一管理模型目录，并分别切换抠图模型与图像增强模型。\r\n- 抠图模型支持 RMBG-1.4、BEN2 Base 和 BiRefNet Lite；增强模型支持 Real-ESRGAN ×4、Swin2SR RealWorld ×4 和 4x-UltraSharp ×4。\r\n- 完善画布抠图与图像增强参数面板，并对齐本地模型、放大倍数、预览和提交交互。\r\n- 调整 Agent 对话、工具过程、任务确认、错误提示和图片生成选择器的展示与交互。\r\n- 修复项目封面、项目打开、设置面板、剪贴板节点、扩图、多角度、打光、标注编辑和画布交互中的多项问题。\r\n- 移除故事板与工作流入口及相关界面。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-17T07:10:51Z",
+  "version": "1.0.10",
+  "notes": "# MagTV v1.0.10\r\n\r\n## 本次更新\r\n\r\n- 将 API Key 与 Agent 模型管理整合为「模型管理」，统一提供“模型供应商”和“Agent 模型”两个分类。\r\n- 完善供应商连接配置、模型搜索与批量管理、启用开关、账单记录、存储健康及本地模型设置的布局和交互。\r\n- 修复「添加模型」跳转，可直接进入模型供应商连接配置；补齐「添加模型」「添加厂商」的悬停态并移除前置加号。\r\n- 统一画布节点、工具栏、模型选择器、智能多尺寸和设置弹层在亮色、暗色主题下的默认态、悬停态与选中态。\r\n- 优化图像节点、历史记录、Agent 对话、消息步骤、任务确认和错误提示的显示与交互。\r\n- 调整画布工具栏迁移规则，移除旧版文本工具栏中已下线的自定义入口。\r\n- 修复引用编辑器、画布缩放、连接菜单、通知气泡、模型显示和配置兼容性中的多项问题。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-17T11:17:43Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.9/MagTV_1.0.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVZCdVBBbmN0M1l2MTVUTlBoMXE4a2dXdVFVVjRxbjNRSU9penQzWElQeTdnRW5FSUx2QXM0Y1ZzeWhqbGFpNVNNV2dJUWFFY2xyd1JmOW9Rb0RUaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkxNDUxCWZpbGU6TWFnVFZfMS4wLjlfeDY0LXNldHVwLmV4ZQpnUDhSTUNuektMR2hPNUdCVkhMNW9uMFhuTE5EV1lsK21adytQRUZuVGExT0U2TkJvdVNnNnZRam9iTHlCbXExcjFNdy9KblIwS1dhbEVSbmR6VURBQT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVV6c2drN3hvbmF3L1ZCVUYzY21XTVI3dEdKbDVyTDUwZVc3c0dGWXQxUmNNTCtzbnFBSlZBRjVyVmpKNmxwbDJzeGJSVWFiYkhZN21TVlZIenpKWEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA2MjYzCWZpbGU6TWFnVFZfMS4wLjEwX3g2NC1zZXR1cC5leGUKc0Z1UGVuMGRuTnk0aDZtcHVpczIvaHptZTNzQklQQXN2YXp4NzZXc1hpa21jd0lkMDk5bkwzK3laOHMvTnpUeHUwc0RpbStRbnNtZEptcU00QitkQ3c9PQo=",
+      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.10/MagTV_1.0.10_x64-setup.exe"
     }
   }
 }
