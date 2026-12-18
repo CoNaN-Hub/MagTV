@@ -1,11 +1,11 @@
 {
-  "version": "1.0.11",
-  "notes": "# MagTV v1.0.11\r\n\r\n## 本次更新\r\n\r\n- 按 TapNow 设置页规范统一 Canvas、偏好设置、模型管理、存储健康页面的容器宽度、留白、页头页签、卡片圆角和分区间距。\r\n- 完善个人资料页在深色、亮色模式下的资料卡、表单布局、社交栏与底部保存区。\r\n- 统一上述设置页在亮色、暗色模式下的说明文字、卡片、分段控件和悬浮、选中层级。\r\n- 模型供应商、Agent 模型供应商与回收站残留整行悬停不再变色，同时保留开关、箭头与「管理」按钮等独立控件的交互反馈。\r\n- 修复「选择厂商」弹窗开关开启态轨道与关闭态圆点颜色，并将标题及厂商项前的图标替换为统一的厂商图标。\r\n- 补充设置页样式回归测试，覆盖静态列表行与独立控件悬停反馈。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-17T14:06:21Z",
+  "version": "1.0.12",
+  "notes": "# MagTV v1.0.12\r\n\r\n## 本次更新\r\n\r\n- 修复「复制提示词」智能引用时图片入参顺序错位，引用编号现在与画布参考缩略图的显示顺序一致。\r\n- 模型映射隐藏 APIMart 整个分组，并同步隐藏 RunningHub 未审核工作流行。\r\n- 重构权限页：新增本机默认批准方式与工作区能力开关，补充系统权限授权按钮、通知任务类型多选以及菜单栏常驻开关。\r\n- 桌面端支持系统通知与菜单栏驻留；关闭主窗口后可按设置继续在系统菜单栏中保留 MagTV。\r\n- 新增画布快捷键设置页，支持查看和修改快捷键，并移除旧的右侧快捷键面板。\r\n- 精简设置页说明文字，修复「编辑土豆」等按钮宽度不一致与部分列表行悬停底色问题。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-18T09:44:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVFqR1ZqdEpVZ2VLQ2t1cTZ2UC9zWTRDMmpCc0FnZ1VHVU1rbXhIdk1SWUY5VmhwYjFTODBlaXpmUTYzZUErbVNlUFhLTGY3cjZUbmhJaTRsWkNRSWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE2MzgxCWZpbGU6TWFnVFZfMS4wLjExX3g2NC1zZXR1cC5leGUKNG5pY0VWdGJ4T1B2dGZFSjNyKzUvWmFUemx6SzB0RTlBcU8wYTVvYWVwSGxUWmN0YW92Q1RGSG91RjZHWUxyck9oUWtQNFAxelpKN2VTQm1LWUlLQnc9PQo=",
-      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.11/MagTV_1.0.11_x64-setup.exe"
+      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.12/MagTV_1.0.12_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVF1a1NuZ3d6OHArckNuWDB4aWdCK2J0TllYVk1paHVOWXZuVDRvV1pEbXVmTlg3Nmg3bDZyVjZld0FyNXJXemgxTFE5WVpxNFJIOGhoNThrTyt5SXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg3MDkxCWZpbGU6TWFnVFZfMS4wLjEyX3g2NC1zZXR1cC5leGUKQlRpL3Z2WEluSG9HUm9KeTk3ZURNSlFNaGo2WE9TNGtVS0dlZzJwaWN3MytWQk5rUDdtdmtncXFSQ0VuYWhkTVpQMytvZTFSK0pxb0Jud0tmTGMxQXc9PQo="
     }
   }
 }
