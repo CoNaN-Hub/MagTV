@@ -1,11 +1,11 @@
 {
-  "version": "1.0.12",
-  "notes": "# MagTV v1.0.12\r\n\r\n## 本次更新\r\n\r\n- 修复「复制提示词」智能引用时图片入参顺序错位，引用编号现在与画布参考缩略图的显示顺序一致。\r\n- 模型映射隐藏 APIMart 整个分组，并同步隐藏 RunningHub 未审核工作流行。\r\n- 重构权限页：新增本机默认批准方式与工作区能力开关，补充系统权限授权按钮、通知任务类型多选以及菜单栏常驻开关。\r\n- 桌面端支持系统通知与菜单栏驻留；关闭主窗口后可按设置继续在系统菜单栏中保留 MagTV。\r\n- 新增画布快捷键设置页，支持查看和修改快捷键，并移除旧的右侧快捷键面板。\r\n- 精简设置页说明文字，修复「编辑土豆」等按钮宽度不一致与部分列表行悬停底色问题。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-18T09:44:51Z",
+  "version": "1.0.13",
+  "notes": "# MagTV v1.0.13\r\n\r\n## 本次更新\r\n\r\n- 修复 Windows 系统通知设置中 MagTV 显示默认文件图标的问题，安装包现在始终提供稳定存在的应用图标资源。\r\n- 更新桌面与开始菜单快捷方式，确保快捷方式图标和系统通知发送者图标都指向有效的 MagTV 图标。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-18T10:58:11Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.12/MagTV_1.0.12_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVF1a1NuZ3d6OHArckNuWDB4aWdCK2J0TllYVk1paHVOWXZuVDRvV1pEbXVmTlg3Nmg3bDZyVjZld0FyNXJXemgxTFE5WVpxNFJIOGhoNThrTyt5SXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg3MDkxCWZpbGU6TWFnVFZfMS4wLjEyX3g2NC1zZXR1cC5leGUKQlRpL3Z2WEluSG9HUm9KeTk3ZURNSlFNaGo2WE9TNGtVS0dlZzJwaWN3MytWQk5rUDdtdmtncXFSQ0VuYWhkTVpQMytvZTFSK0pxb0Jud0tmTGMxQXc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVdoYXVjY3dDVnNMSGNUVGVOb2lsNnJlTW05OEpmb1BzbzRadWR6YjJGS0ZCc0MreXI5YzlBaWVUS2JUd3AyamdQKzRLUm9ab1RFaE5xZXdWSlJ3NkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTkxNDkxCWZpbGU6TWFnVFZfMS4wLjEzX3g2NC1zZXR1cC5leGUKY1lDSCtKTEluT3dBeGo4VjQyRDlSOXpkdXJLejlXS3h2NnA2UWhhVmFZOG5SZGQyeVlCSjNvZENyaHRMaXp4ZC9ET2ZrWjRla1laSm03WUFlNlJkRGc9PQo=",
+      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.13/MagTV_1.0.13_x64-setup.exe"
     }
   }
 }
