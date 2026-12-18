@@ -1,11 +1,11 @@
 {
-  "version": "1.0.13",
-  "notes": "# MagTV v1.0.13\r\n\r\n## 本次更新\r\n\r\n- 修复 Windows 系统通知设置中 MagTV 显示默认文件图标的问题，安装包现在始终提供稳定存在的应用图标资源。\r\n- 更新桌面与开始菜单快捷方式，确保快捷方式图标和系统通知发送者图标都指向有效的 MagTV 图标。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-18T10:58:11Z",
+  "version": "1.0.14",
+  "notes": "# MagTV v1.0.14\r\n\r\n## 本次更新\r\n\r\n- 更新下载优先使用加速线路，失败时自动回退到 GitHub 官方源，并显示实时下载百分比。\r\n- 恢复桌面端自动检查更新：启动后自动检测，发现新版本时通过吉祥物气泡主动提醒，并定时复查。\r\n- 更新提示和更新气泡改为纯文本排版，不再显示原始 Markdown 标记。\r\n- 继续包含 1.0.13 的系统通知图标修复：快捷方式与通知发送者始终使用有效的 MagTV 图标。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-18T11:11:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVdoYXVjY3dDVnNMSGNUVGVOb2lsNnJlTW05OEpmb1BzbzRadWR6YjJGS0ZCc0MreXI5YzlBaWVUS2JUd3AyamdQKzRLUm9ab1RFaE5xZXdWSlJ3NkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTkxNDkxCWZpbGU6TWFnVFZfMS4wLjEzX3g2NC1zZXR1cC5leGUKY1lDSCtKTEluT3dBeGo4VjQyRDlSOXpkdXJLejlXS3h2NnA2UWhhVmFZOG5SZGQyeVlCSjNvZENyaHRMaXp4ZC9ET2ZrWjRla1laSm03WUFlNlJkRGc9PQo=",
-      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.13/MagTV_1.0.13_x64-setup.exe"
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.14/MagTV_1.0.14_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWEvb1VrbllaemdkdXJoTUxYZ2Vzai9KL25XZ2t3ZUx2aVBtZy9FQlUvbFpHSk01SlZxaEh0N0w4d1NpQzYyekVGaGFwTS9hYWFZVlV2SC8zMkJXMEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTkyMzE4CWZpbGU6TWFnVFZfMS4wLjE0X3g2NC1zZXR1cC5leGUKUGtUN0I2UVI1Y2s0SjdTK3kvUmQrWThFRG5vY2xoMUhObXFyQU5QWFViYmJla3VBaWNGd05xVFdiZ04vc3JKRytYcWJIcENsYzJ3c2ZuWHBBbVVzQkE9PQo="
     }
   }
 }
