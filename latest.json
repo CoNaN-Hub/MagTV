@@ -1,11 +1,11 @@
 {
-  "version": "1.0.17",
-  "notes": "# MagTV v1.0.17\r\n\r\n## 本次更新\r\n\r\n- 下载设置支持选择保存位置：系统下载文件夹、每次下载时询问，或指定其他文件夹；单文件下载与批量下载都会遵循该设置。\r\n- 「插件」与「MCP 控制」合并为「插件扩展」，通过页面顶部的「插件 / MCP」标签切换。\r\n- 精简插件扩展与 MCP 控制页的说明内容；「连接要求与步骤」默认收起，需要时再展开。\r\n- 「工具发现方式」改为双选项卡片，可直接对比「按需发现」与「完整工具列表」，点击即可保存，不再遮挡下方设置。\r\n- 导航调整：「应用」分组改为「本机」，「关于与更新」改为「关于 MagTV」并移至最后；更新账单记录、插件扩展与下载图标。\r\n- 「关于 MagTV」页对齐下载页的窄页卡片布局，更新检查与安装流程保持不变。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-19T11:11:19Z",
+  "version": "1.0.18",
+  "notes": "# MagTV v1.0.18\n\n## 本次更新\n\n- 更新提醒改为窗口顶部居中的紧凑提示条，只显示版本号和操作，不再展开长篇更新说明。\n- 移除更新/模型下载时的黄色吃豆人动画，改为简洁的进度条与加载圈。\n- 更新提醒不再借用吉祥物，画布助手入口只由用户主动开启。\n- 修复升级后的残留状态：旧版本因更新提醒自动显示的吉祥物会恢复为隐藏；用户主动用 Ctrl+Shift+M 显示的吉祥物会继续保留。\n- 界面中可见的 MTV 文案统一改为 MagTV。\n- 关于页标题改为「关于MagTV」，「检查更新」改为「当前版本」，常驻显示「当前已是最新版本」或「有版本更新」。\n- 新增「自动下载推荐更新」开关：开启后后台预下载更新包，安装前仍需确认「重启并更新」；强制更新不受影响。\n- 模型映射只保留 RunningHub、Tudou 两个可用厂商，厂商名称改为首字母大写格式。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-19T12:22:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVJ0WjRndGFlS284SVFCcGRJbkw3RmU1c3ZHWjJ0dkVBOVQ3VjJqV0dNWmJEWTZIN1pyeFNjTWVGbXFaSmx3UENVaW1zU053dEViSnJIU1F4MlRyaXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc4Njc5CWZpbGU6TWFnVFZfMS4wLjE3X3g2NC1zZXR1cC5leGUKa1N2djVBdlZrck5VQTBlYW9IV2xxQnJtOStOMVJZMm9ocUhJNU96bVZaaHREOUJPdzVkVFdRa1hULzBrVmdYUkYvNmhYU2JUNXNzeU40L05zSGpnQ0E9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.17/MagTV_1.0.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWM5VVc5N2htNEFsM1l2aUxqRU1WcVhpUTRzZ0NmSGNWMzJqS0hTRk1ka2hJdTZvY2wwWDk2UWhEbkFrOFl0djZjaFJzY2hZRUp0cDNvbmVZd1ROQ2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyOTQ0CWZpbGU6TWFnVFZfMS4wLjE4X3g2NC1zZXR1cC5leGUKSGo0WTExcnNwM1dQQ0RSZjl1ZkJBZllGMmUvbXVlbnF6TVkrQUF6OFNsVjJVSENKbDdKbGZ0NTlwYTJYelZORU9Ubko1V1YyamRRT1VhWVl5SjdXQ3c9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.18/MagTV_1.0.18_x64-setup.exe"
     }
   }
 }
