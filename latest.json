@@ -1,11 +1,11 @@
 {
-  "version": "1.0.15",
-  "notes": "# MagTV v1.0.15\r\n\r\n## 本次更新\r\n\r\n- 修复复制 Agent 文案后粘贴出现内部复制标记的问题，兼容带 Markdown 包裹的旧标记。\r\n- 顶部余额、生成费用和账单展示统一使用 Credits。\r\n- 调整框选节点右侧“+”按钮的尺寸、颜色和亮暗主题适配。\r\n- 设置中补充下载页面，显示系统下载目录并支持选择其他目录。\r\n\r\n- 更新下载优先使用加速线路，失败时自动回退到 GitHub 官方源，并显示实时下载百分比。\r\n- 恢复桌面端自动检查更新：启动后自动检测，发现新版本时通过吉祥物气泡主动提醒，并定时复查。\r\n- 更新提示和更新气泡改为纯文本排版，不再显示原始 Markdown 标记。\r\n- 继续包含 1.0.13 的系统通知图标修复：快捷方式与通知发送者始终使用有效的 MagTV 图标。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-19T03:12:15Z",
+  "version": "1.0.16",
+  "notes": "# MagTV v1.0.16\r\n\r\n## 本次更新\r\n\r\n- 修复复制 Agent 文案后粘贴出现内部复制标记的问题，兼容带 Markdown 包裹的旧标记。\r\n- 顶部余额、生成费用和账单展示统一使用 Credits。\r\n- 调整框选节点右侧“+”按钮的尺寸、颜色和亮暗主题适配。\r\n- 设置中补充下载页面，显示系统下载目录并支持选择其他目录。\r\n- 修复模型管理列表右侧箭头按钮的底色与亮暗主题悬停状态。\r\n- 堆叠（PILE）悬停：成员条固定显示在展开卡片下方且不再被遮挡，支持成员缩略图切换、当前项强调线和悬浮提示。\r\n- 堆叠（PILE）悬停：白色线框仅在悬停时出现，先贴合首层卡片尺寸，展开动画结束后落到最底层卡片。\r\n- 对齐文件与应用页的「存储 / 外部应用」页签和下载页布局，并统一亮暗主题样式。\r\n\r\n- 更新下载优先使用加速线路，失败时自动回退到 GitHub 官方源，并显示实时下载百分比。\r\n- 恢复桌面端自动检查更新：启动后自动检测，发现新版本时通过吉祥物气泡主动提醒，并定时复查。\r\n- 更新提示和更新气泡改为纯文本排版，不再显示原始 Markdown 标记。\r\n- 继续包含 1.0.13 的系统通知图标修复：快捷方式与通知发送者始终使用有效的 MagTV 图标。\r\n\r\n## 升级说明\r\n\r\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-19T09:01:59Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVlVeFFvMWV6RFhzNHN3cUlSbEtsOFhiM1BZVk4zanprSnc3STBJdllzeUVzd3ZzcE1vay9yVk0rS1Q0S2ltV0hvOXRvUndjYWpXVnJac2NSNGt4elF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ5OTM1CWZpbGU6TWFnVFZfMS4wLjE1X3g2NC1zZXR1cC5leGUKeXJDT0VGMlhMZk5tSVR3dmU3ZDYvWHFjNG1JUFp3NTIvRm5EWFJNZEFObWE5VjNnc0NQcDZnSUlDcGRrRXAvbXU3cE1GSlRDTHJmbCtvVEZnSjQ4RFE9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.15/MagTV_1.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWRVYUlWYXB3eXJ5ZXRYM1plbExhbHlaZHpVQ2ZhR0gvUTJuNmVtV0ltMUxDcU91WmhSTSsrMFRlRXM2TkNqWUp4b09UZzl2TVlZa0hhU1dzdE1oZFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjcwOTE5CWZpbGU6TWFnVFZfMS4wLjE2X3g2NC1zZXR1cC5leGUKbWcrd0dRZDRHbnJ5MGZSU2ZHU2ZSOS9oVXNiYXc5VDV2eE5nQzRwblhrdEoyT3JSNjg4eFNPc1NoZDUvV3lvTklPS2QwWkJ4MUJsNUNpSSs5aUJMQmc9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.16/MagTV_1.0.16_x64-setup.exe"
     }
   }
 }
