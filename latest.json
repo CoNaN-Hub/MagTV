@@ -1,11 +1,11 @@
 {
-  "version": "1.0.18",
-  "notes": "# MagTV v1.0.18\n\n## 本次更新\n\n- 更新提醒改为窗口顶部居中的紧凑提示条，只显示版本号和操作，不再展开长篇更新说明。\n- 移除更新/模型下载时的黄色吃豆人动画，改为简洁的进度条与加载圈。\n- 更新提醒不再借用吉祥物，画布助手入口只由用户主动开启。\n- 修复升级后的残留状态：旧版本因更新提醒自动显示的吉祥物会恢复为隐藏；用户主动用 Ctrl+Shift+M 显示的吉祥物会继续保留。\n- 界面中可见的 MTV 文案统一改为 MagTV。\n- 关于页标题改为「关于MagTV」，「检查更新」改为「当前版本」，常驻显示「当前已是最新版本」或「有版本更新」。\n- 新增「自动下载推荐更新」开关：开启后后台预下载更新包，安装前仍需确认「重启并更新」；强制更新不受影响。\n- 模型映射只保留 RunningHub、Tudou 两个可用厂商，厂商名称改为首字母大写格式。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-19T12:22:24Z",
+  "version": "1.0.19",
+  "notes": "# MagTV v1.0.19\n\n## 本次更新\n\n- 修复代理网络下土豆连接验证、模型请求和生成结果下载失败的问题。\n- 检测到 Windows 系统代理或 HTTP(S)_PROXY 环境代理时使用代理；没有配置代理时继续直连，不要求 VPN 常开。\n- 修正 Agent 输入框上方提示条在面板中的居中对齐。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-21T06:44:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWM5VVc5N2htNEFsM1l2aUxqRU1WcVhpUTRzZ0NmSGNWMzJqS0hTRk1ka2hJdTZvY2wwWDk2UWhEbkFrOFl0djZjaFJzY2hZRUp0cDNvbmVZd1ROQ2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyOTQ0CWZpbGU6TWFnVFZfMS4wLjE4X3g2NC1zZXR1cC5leGUKSGo0WTExcnNwM1dQQ0RSZjl1ZkJBZllGMmUvbXVlbnF6TVkrQUF6OFNsVjJVSENKbDdKbGZ0NTlwYTJYelZORU9Ubko1V1YyamRRT1VhWVl5SjdXQ3c9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.18/MagTV_1.0.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWFKU3pHdFdKRnZEOGJvamhMSnV3YURKWjNBT0tRNG5uTWVxYVVqNlo2TDZFSnMwVTlhMjAvclc3Z1BJeUcwS2M0LzJ4SmJRTWw4Zkwxb2R3dkFQTUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1NDU2CWZpbGU6TWFnVFZfMS4wLjE5X3g2NC1zZXR1cC5leGUKWTFscmlUeEh3VTNGQnc4V3RheitFYVA2bmo5VmREd3M5N2N3NE5jL0p3ZlU5Znhydk10L3B6YTdJcEVlbWgyeTI1NWJYa05lUGxDSWtEVWk4a3IxQWc9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.19/MagTV_1.0.19_x64-setup.exe"
     }
   }
 }
