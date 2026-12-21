@@ -1,11 +1,11 @@
 {
-  "version": "1.0.19",
-  "notes": "# MagTV v1.0.19\n\n## 本次更新\n\n- 修复代理网络下土豆连接验证、模型请求和生成结果下载失败的问题。\n- 检测到 Windows 系统代理或 HTTP(S)_PROXY 环境代理时使用代理；没有配置代理时继续直连，不要求 VPN 常开。\n- 修正 Agent 输入框上方提示条在面板中的居中对齐。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-21T06:44:16Z",
+  "version": "1.0.20",
+  "notes": "# MagTV v1.0.20\n\n## 本次更新\n\n- 提示词反推支持选择模型后直接创建连线文本卡，生成结果自动回填。\n- 重整厂商连接设置：标签切换、双列模型列表、图片优先排序与独立内容滚动。\n- 新增模型目录与价格检查入口，保留已有模型配置并显示查询结果。\n- 修复价格缓存刷新，补充图片分档价格范围与计费类型提示。\n- 精简计费设置文案，优化控件对齐和连接验证错误提示。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-21T13:17:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWFKU3pHdFdKRnZEOGJvamhMSnV3YURKWjNBT0tRNG5uTWVxYVVqNlo2TDZFSnMwVTlhMjAvclc3Z1BJeUcwS2M0LzJ4SmJRTWw4Zkwxb2R3dkFQTUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1NDU2CWZpbGU6TWFnVFZfMS4wLjE5X3g2NC1zZXR1cC5leGUKWTFscmlUeEh3VTNGQnc4V3RheitFYVA2bmo5VmREd3M5N2N3NE5jL0p3ZlU5Znhydk10L3B6YTdJcEVlbWgyeTI1NWJYa05lUGxDSWtEVWk4a3IxQWc9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.19/MagTV_1.0.19_x64-setup.exe"
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.20/MagTV_1.0.20_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVMwMVdrTytCbXlTbjV3di9ENzdjV2VmWlc1Nk9lZ2RZaFNLUzF6YUtoNjE2VjVuUUxwUkJBaGtFdlcyOStXeEQ5dy9YdHc3T2lvcURSNzFPZGxjTlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5MDM4CWZpbGU6TWFnVFZfMS4wLjIwX3g2NC1zZXR1cC5leGUKM3FLbkpoZDhPRnR4ZFMxbU05TDZ6SFJ2MXpSTWdGVW95dlZJWHZkbi9CZ0dEMTJQNWJoS0VxODZGbkVFMXFxdG8rZ3BaOTg4YWROTGFKdm55UUQ1RFE9PQo="
     }
   }
 }
