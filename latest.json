@@ -1,11 +1,11 @@
 {
-  "version": "1.0.20",
-  "notes": "# MagTV v1.0.20\n\n## 本次更新\n\n- 提示词反推支持选择模型后直接创建连线文本卡，生成结果自动回填。\n- 重整厂商连接设置：标签切换、双列模型列表、图片优先排序与独立内容滚动。\n- 新增模型目录与价格检查入口，保留已有模型配置并显示查询结果。\n- 修复价格缓存刷新，补充图片分档价格范围与计费类型提示。\n- 精简计费设置文案，优化控件对齐和连接验证错误提示。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
-  "pub_date": "2026-12-21T13:17:18Z",
+  "version": "1.0.21",
+  "notes": "# MagTV v1.0.21\n\n## 本次更新\n\n- 更新提示条按画布区域顶部居中定位。\n- 模型广场结果展示模型图标，并优先列出图片模型。\n- 修复模型映射列表滚动和状态筛选；关闭开关仅显示已验证，开启时仅显示待审核。\n- 精简映射详情和工具栏，调整筛选项布局。\n\n## 升级说明\n\nWindows x64 安装包支持覆盖升级。已有项目、模型文件和配置沿用原应用数据目录。",
+  "pub_date": "2026-12-21T14:03:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.20/MagTV_1.0.20_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVMwMVdrTytCbXlTbjV3di9ENzdjV2VmWlc1Nk9lZ2RZaFNLUzF6YUtoNjE2VjVuUUxwUkJBaGtFdlcyOStXeEQ5dy9YdHc3T2lvcURSNzFPZGxjTlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU5MDM4CWZpbGU6TWFnVFZfMS4wLjIwX3g2NC1zZXR1cC5leGUKM3FLbkpoZDhPRnR4ZFMxbU05TDZ6SFJ2MXpSTWdGVW95dlZJWHZkbi9CZ0dEMTJQNWJoS0VxODZGbkVFMXFxdG8rZ3BaOTg4YWROTGFKdm55UUQ1RFE9PQo="
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.21/MagTV_1.0.21_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVpHbVVkbXFQVXQ4RVZidmJoNDFFZGYwdzMycWVFbVVkT2M4NmNQWXI5Y2tZa3dRTXBpY2ptRlc5dEJPTUkyMy9CZGNjdUpsTWRQUzNPOVBVMWlpMUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYxNzgwCWZpbGU6TWFnVFZfMS4wLjIxX3g2NC1zZXR1cC5leGUKZWdIbGx2aGY3TmNOQk1IOTkvSlR1NWZaZE0vZ0x4Tm1rVEVpQ1M3ODg0RFdiSFJldTVQRHMyTUVYenc3NkZycUpwOXcxZ1ZFdlFLb2tweUxZRHJ5RHc9PQo="
     }
   }
 }
