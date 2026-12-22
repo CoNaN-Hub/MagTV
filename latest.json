@@ -1,11 +1,11 @@
 {
-  "version": "1.0.25",
-  "notes": "# MagTV v1.0.25\n\n## 本次更新\n\n- 下载完成后移除重复的画布更新提示条，仅保留标题栏更新入口。\n- 标题栏更新按钮改为与重启并更新按钮一致的深蓝底色和白色文字。",
-  "pub_date": "2026-12-22T02:35:07Z",
+  "version": "1.0.26",
+  "notes": "# MagTV v1.0.26\r\n\r\n- 调整存储管理与应用管理分组，迁移存储路径和导演台资源入口。\r\n- 移除无实际作用的缓存位置和缓存上限设置，明确可释放空间与项目占用。\r\n- 项目列表接入打开项目，调整列表间距与分隔线。\r\n- 导演台资源支持直接下载安装，更新标题和导演台图标。",
+  "pub_date": "2026-12-22T07:25:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWJ6SXMzWGg0QW1LS1VVaFNZTTlSZnZtdXIydXhPcTFjSzBZbk5oRm5KTzBqTTRkZlQ4TFN0djg3NXp3SVpZNDM5cGhHaURTZmgyRVJ4R1FQOUhkaUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA2OTA3CWZpbGU6TWFnVFZfMS4wLjI1X3g2NC1zZXR1cC5leGUKdDNUd2lKb05oazUwMzhkNDhMMGhiSmhYYTMvc2tnR2R0aUdJTEJVTHBVNThrNks5SzlDRGU4ckwzWml3cElPTS9QRG1QenVFTWgxMnVTWEVhQTAzQVE9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.25/MagTV_1.0.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVRGa2UxQjhRTElZc2NjazhCOGs2SnJCMExGWXU1QkdJVDQvSlE2Nlh0cXRtUFpjemdOd1RaVUViL3dVUWRpT0NDbHh1M1RkVGwrQVkzam5SWVEzVkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI0MzU0CWZpbGU6TWFnVFZfMS4wLjI2X3g2NC1zZXR1cC5leGUKbWlFeUtsS1REUzFjb1lEeXdyUXllaGdxVGgyWitvQTJhNU9NMUxUWnA5eTJsVDNRL0tjdHZkbXZtUFJGMXZQZW9NRVVqSnZtMW9GVjNHU2pLNE1pQXc9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.26/MagTV_1.0.26_x64-setup.exe"
     }
   }
 }
