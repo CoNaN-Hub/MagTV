@@ -1,11 +1,11 @@
 {
-  "version": "1.0.27",
-  "notes": "# MagTV v1.0.27\r\n\r\n- 历史面板过滤失败任务，修正图片占位图标并移除顶部高光。\r\n- 快速切分与样机快照不再误触发上传记录和传输弹窗。\r\n- 调整亮暗主题令牌、设置按钮与导航状态、扩图预览和添加节点菜单样式。",
-  "pub_date": "2026-12-22T14:37:30Z",
+  "version": "1.0.28",
+  "notes": "# MagTV v1.0.28\r\n\r\n- 新增模型类型列，按能力或模型标识显示图片、文本、视频、音频模型。\r\n- 新增 Provider 仅保留土豆、工作流 API 和自定义接口，其他内置厂商隐藏于新增列表。",
+  "pub_date": "2026-12-22T15:40:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVZyWm1JZXZXOUwyeXlYOER6MTBVem5sUndrUHdjdHg4c2ZNbS9ndDVDbjhtVmM2WkNKTXBOYS9FNG02VEVodkR3ZFVnamo4YmI4aFlhZFFrbXVxcWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwMjUwCWZpbGU6TWFnVFZfMS4wLjI3X3g2NC1zZXR1cC5leGUKK29FRGVFdHV5SkNuTkFIbnBTNURPVng4NGNaTEUyc3hnemJObHY0c1Q1RGpiTG51eVYyZUMwQ3hFcWJIS3dJT2M5Rk9aVHJ6NDhmSXBVYUg2NDFLQ1E9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.27/MagTV_1.0.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWV3dm1zWUxsemJHQUdteStFNzA3NFZlYTE3VTdqei84d0NsbUNSS3cxUXJpT3JNWGNOdkxZbEo2MHFuYlBIbVYwTU9DVXpOSG5Gb2JkYlh4bGlvNWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0MDM3CWZpbGU6TWFnVFZfMS4wLjI4X3g2NC1zZXR1cC5leGUKYm8wMGc3dzFZVXlnVDlBa2NwV3o5MzRXVmRtaTJaR0pjanR4RFBYTHNBaTB1RlhMakZOY1FCN0ZNN1diRlh4YWlWM2tUSHV5SnFWbzE1Q3YrellGQUE9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.28/MagTV_1.0.28_x64-setup.exe"
     }
   }
 }
