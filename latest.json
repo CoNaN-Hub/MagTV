@@ -1,11 +1,11 @@
 {
-  "version": "1.0.24",
-  "notes": "# MagTV v1.0.24\n\n## 本次更新\n\n- 移除文本卡右上角的上传文本按钮。\n- 修复自动推荐更新下载状态与标题栏更新入口；后台下载失败后自动重试。\n- 修复下载位置设置，按系统下载目录、自定义目录或每次询问执行。",
-  "pub_date": "2026-12-22T02:10:59Z",
+  "version": "1.0.25",
+  "notes": "# MagTV v1.0.25\n\n## 本次更新\n\n- 下载完成后移除重复的画布更新提示条，仅保留标题栏更新入口。\n- 标题栏更新按钮改为与重启并更新按钮一致的深蓝底色和白色文字。",
+  "pub_date": "2026-12-22T02:35:07Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.24/MagTV_1.0.24_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWRRSDF1YVhrOFJRd0loQzlrQS9CVEkxcUNOVjlFeU5YQ3J5bWkvV0N4Z01VdTAySjczRTBEdDlVTnFmYldlbmdWcTR0T3ZlaytMQWlCVjNZU1dxbFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA1NDU5CWZpbGU6TWFnVFZfMS4wLjI0X3g2NC1zZXR1cC5leGUKZnlzeW13U1dQWTRjaGhNMld0akhzU2FPcUNnRkl0NXJmMk5ma2xmYytvMUgrRmJ2aWRXK3RJYmgzOXRJVWFOc09vcWFPdkZSWUZIakkvTDVsVy9ZQmc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWJ6SXMzWGg0QW1LS1VVaFNZTTlSZnZtdXIydXhPcTFjSzBZbk5oRm5KTzBqTTRkZlQ4TFN0djg3NXp3SVpZNDM5cGhHaURTZmgyRVJ4R1FQOUhkaUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA2OTA3CWZpbGU6TWFnVFZfMS4wLjI1X3g2NC1zZXR1cC5leGUKdDNUd2lKb05oazUwMzhkNDhMMGhiSmhYYTMvc2tnR2R0aUdJTEJVTHBVNThrNks5SzlDRGU4ckwzWml3cElPTS9QRG1QenVFTWgxMnVTWEVhQTAzQVE9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.25/MagTV_1.0.25_x64-setup.exe"
     }
   }
 }
