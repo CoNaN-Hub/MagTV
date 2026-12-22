@@ -1,11 +1,11 @@
 {
-  "version": "1.0.26",
-  "notes": "# MagTV v1.0.26\r\n\r\n- 调整存储管理与应用管理分组，迁移存储路径和导演台资源入口。\r\n- 移除无实际作用的缓存位置和缓存上限设置，明确可释放空间与项目占用。\r\n- 项目列表接入打开项目，调整列表间距与分隔线。\r\n- 导演台资源支持直接下载安装，更新标题和导演台图标。",
-  "pub_date": "2026-12-22T07:25:54Z",
+  "version": "1.0.27",
+  "notes": "# MagTV v1.0.27\r\n\r\n- 历史面板过滤失败任务，修正图片占位图标并移除顶部高光。\r\n- 快速切分与样机快照不再误触发上传记录和传输弹窗。\r\n- 调整亮暗主题令牌、设置按钮与导航状态、扩图预览和添加节点菜单样式。",
+  "pub_date": "2026-12-22T14:37:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVRGa2UxQjhRTElZc2NjazhCOGs2SnJCMExGWXU1QkdJVDQvSlE2Nlh0cXRtUFpjemdOd1RaVUViL3dVUWRpT0NDbHh1M1RkVGwrQVkzam5SWVEzVkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI0MzU0CWZpbGU6TWFnVFZfMS4wLjI2X3g2NC1zZXR1cC5leGUKbWlFeUtsS1REUzFjb1lEeXdyUXllaGdxVGgyWitvQTJhNU9NMUxUWnA5eTJsVDNRL0tjdHZkbXZtUFJGMXZQZW9NRVVqSnZtMW9GVjNHU2pLNE1pQXc9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.26/MagTV_1.0.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVZyWm1JZXZXOUwyeXlYOER6MTBVem5sUndrUHdjdHg4c2ZNbS9ndDVDbjhtVmM2WkNKTXBOYS9FNG02VEVodkR3ZFVnamo4YmI4aFlhZFFrbXVxcWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwMjUwCWZpbGU6TWFnVFZfMS4wLjI3X3g2NC1zZXR1cC5leGUKK29FRGVFdHV5SkNuTkFIbnBTNURPVng4NGNaTEUyc3hnemJObHY0c1Q1RGpiTG51eVYyZUMwQ3hFcWJIS3dJT2M5Rk9aVHJ6NDhmSXBVYUg2NDFLQ1E9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.27/MagTV_1.0.27_x64-setup.exe"
     }
   }
 }
