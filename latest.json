@@ -1,11 +1,11 @@
 {
-  "version": "1.0.28",
-  "notes": "# MagTV v1.0.28\r\n\r\n- 新增模型类型列，按能力或模型标识显示图片、文本、视频、音频模型。\r\n- 新增 Provider 仅保留土豆、工作流 API 和自定义接口，其他内置厂商隐藏于新增列表。",
-  "pub_date": "2026-12-22T15:40:37Z",
+  "version": "1.0.29",
+  "notes": "# MagTV v1.0.29\r\n\r\n- 优化历史面板、素材库、顶部工具栏和更新按钮的主题显示。\r\n- 优化样机操作：设备菜单随工具栏定位且不随画布缩放变形，移除设备选择箭头并更新截图图标。\r\n- 空样机使用设备模型自带壁纸；截图按钮继续支持导出样机图像。\r\n- 修正历史面板滚动条显示与层级。",
+  "pub_date": "2026-12-23T05:34:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWV3dm1zWUxsemJHQUdteStFNzA3NFZlYTE3VTdqei84d0NsbUNSS3cxUXJpT3JNWGNOdkxZbEo2MHFuYlBIbVYwTU9DVXpOSG5Gb2JkYlh4bGlvNWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0MDM3CWZpbGU6TWFnVFZfMS4wLjI4X3g2NC1zZXR1cC5leGUKYm8wMGc3dzFZVXlnVDlBa2NwV3o5MzRXVmRtaTJaR0pjanR4RFBYTHNBaTB1RlhMakZOY1FCN0ZNN1diRlh4YWlWM2tUSHV5SnFWbzE1Q3YrellGQUE9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.28/MagTV_1.0.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVp1YVJTZkhmNjFYd25HUnlIb3VWYzNPQ3F5ejhROWswTzBhaG8xdnVEVkN1ZGo4UllYVXpHU050REd0YURNQzdYSXJlWS8vV3VwZEZUa0ZtcTIwZGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA0MDY0CWZpbGU6TWFnVFZfMS4wLjI5X3g2NC1zZXR1cC5leGUKRGt2cDIwQlhQUHNTMUdKVW9IK0pGUVUzRzJlVjRKcmdKSVNGeCtXYXREK3Y4RGxCQTZPVzlpNkQ4NTg3eEhtUW5nS2NMR05KelUxMm1Ya1djMXlDRGc9PQo=",
+      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.29/MagTV_1.0.29_x64-setup.exe"
     }
   }
 }
