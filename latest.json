@@ -1,11 +1,11 @@
 {
-  "version": "1.0.32",
-  "notes": "# MagTV v1.0.32\r\n\r\n- 优化历史面板、素材库、顶部工具栏和更新按钮的主题显示。\r\n- 优化样机操作：设备菜单随工具栏定位且不随画布缩放变形，移除设备选择箭头并更新截图图标。\r\n- 空样机使用设备模型自带壁纸；截图按钮继续支持导出样机图像。\r\n- 修正历史面板滚动条显示与层级。\r\n- 对齐 TP Canvas 标签图标的几何比例与亮暗模式颜色。\r\n- 对齐右上角积分按钮的 surface、hover、按下和 focus-visible 状态。\r\n- 修正标题栏更新按钮图标与文字的亮暗主题颜色。\r\n- 统一亮色模式下画布导航、工具栏、左侧栏图标及账号首字颜色，并移除头像 hover 变化。",
-  "pub_date": "2026-12-24T03:36:53Z",
+  "version": "1.0.33",
+  "notes": "# MagTV v1.0.33\r\n\r\n- 优化历史面板、素材库、顶部工具栏和更新按钮的主题显示。\r\n- 优化样机操作：设备菜单随工具栏定位且不随画布缩放变形，移除设备选择箭头并更新截图图标。\r\n- 空样机使用设备模型自带壁纸；截图按钮继续支持导出样机图像。\r\n- 修正历史面板滚动条显示与层级。\r\n- 修正顶部项目栏图标在亮暗模式下显示为色块的问题，并对齐 TP Canvas 图标比例与颜色。\r\n- 对齐右上角积分按钮的 surface、hover、按下和 focus-visible 状态。\r\n- 修正标题栏更新按钮图标与文字的亮暗主题颜色。\r\n- 统一亮色模式下画布导航、工具栏、左侧栏图标及账号首字颜色，并移除头像 hover 变化。\r\n- 修正亮色模式节点外框、连接按钮与拖拽连线颜色。\r\n- 为底部参考缩略图添加悬停排序和双击聚焦/返回交互。",
+  "pub_date": "2026-12-24T09:03:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVk1Vko1RmdMWlg4UnVGMHB5WmRWa3l3NXAwMHVuSFpzbk4zejFlZ05obS9XL2xmUTcrK1ZuVEtWbmtxSWh3REtUVzVxVityOE5taTZSNENzcTBWc2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgzNDEzCWZpbGU6TWFnVFZfMS4wLjMyX3g2NC1zZXR1cC5leGUKTzJUUkliUm5kZ09jMlBIZEllYVJ2QitJc3hIVEpuZlNWSTczN2RjLzhHKzQ5Ry9nT0JHcXRIL0NmM1kzT0NCZWpVYlNuaS9MSGRXUXZERnA4YlVoQXc9PQo=",
-      "url": "https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.32/MagTV_1.0.32_x64-setup.exe"
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.33/MagTV_1.0.33_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWR2OVo1SzlUbmhqZHZYYlB4QnRWTUpMNHl6RTBHQUZPU2s0UFMzWXZSenNaZWJrbkhXd3RocTlHVGI1dlhxZXhnOFVwQWYwcXh2Z29hUzJ5bk9jRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzMDIxCWZpbGU6TWFnVFZfMS4wLjMzX3g2NC1zZXR1cC5leGUKZExhVm5LaXpvbThMMHVOeEZkZlFSZG51V1FrcjM5UHFjU1N3WjF5SGdKVU1vTmpBR2xPUG9DcWFIVmx6c1BMZmwrOGxUVU9LZVg2NkdWVVYwOGJTQkE9PQo="
     }
   }
 }
