@@ -1,11 +1,11 @@
 {
-  "version": "1.0.37",
-  "notes": "# MagTV v1.0.37\r\n\r\n- 对齐画布引用生成的节点顺序与新卡聚焦行为，固定节点卡左右连接出口。\r\n- 移除画布吉祥物及其快捷键，并修复亮色模式下节点卡左右“+”按钮的颜色对比。",
-  "pub_date": "2026-12-25T12:08:51Z",
+  "version": "1.0.38",
+  "notes": "# MagTV v1.0.38\r\n\r\n- 修复 Agent 生图节点未连接到生成开始时选中的上游媒体节点的问题。",
+  "pub_date": "2026-12-25T12:31:55Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.37/MagTV_1.0.37_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWMzZUg1VFBCYVpRSU9ldlZTbjRnbFZ1R0Nwa05nN0NkQmpqaWc1SlN4ZmRJOERSLzU1WUV0K2R3SS9XQi9kTlhaQXA0UENvNjgzaDZIVW9PTHR2OEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5MTQ1CWZpbGU6TWFnVFZfMS4wLjM3X3g2NC1zZXR1cC5leGUKb1hqN1Z4MVlGUEdwdnhLTDd3VWxBZ2J0dDRnMHYxdjZkL1I5cjZVakJqUW5rL2NxVm5iMFZkR0ZnMk1PZ2REQlZ3TVNUOVhzUG1ic1o3NkdhY0o2REE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVM1R042R2d0dEwzYjgxbDM2L3hXKytIR0JaczluemtwWDZGd240MzhLWHBXL2JHRlB6MC9Ec3pRSEl1TVRIaGVFWHBnQWtUVGtOUDI5Zm9sRm5UUVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxOTE1CWZpbGU6TWFnVFZfMS4wLjM4X3g2NC1zZXR1cC5leGUKOS9LR09neTJoNmdNT1dTSWVtN1hFSldWcUtpL25pNzV5NXN4YVhJUTZKNTZ5UHMyWW9DYmRkMkdMM3VLdlVremRHK2ZSd2doTXRqVHRmb3kzUUxNRFE9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.38/MagTV_1.0.38_x64-setup.exe"
     }
   }
 }
