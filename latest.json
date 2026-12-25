@@ -1,11 +1,11 @@
 {
-  "version": "1.0.33",
-  "notes": "# MagTV v1.0.33\r\n\r\n- 优化历史面板、素材库、顶部工具栏和更新按钮的主题显示。\r\n- 优化样机操作：设备菜单随工具栏定位且不随画布缩放变形，移除设备选择箭头并更新截图图标。\r\n- 空样机使用设备模型自带壁纸；截图按钮继续支持导出样机图像。\r\n- 修正历史面板滚动条显示与层级。\r\n- 修正顶部项目栏图标在亮暗模式下显示为色块的问题，并对齐 TP Canvas 图标比例与颜色。\r\n- 对齐右上角积分按钮的 surface、hover、按下和 focus-visible 状态。\r\n- 修正标题栏更新按钮图标与文字的亮暗主题颜色。\r\n- 统一亮色模式下画布导航、工具栏、左侧栏图标及账号首字颜色，并移除头像 hover 变化。\r\n- 修正亮色模式节点外框、连接按钮与拖拽连线颜色。\r\n- 为底部参考缩略图添加悬停排序和双击聚焦/返回交互。",
-  "pub_date": "2026-12-24T09:03:41Z",
+  "version": "1.0.35",
+  "notes": "# MagTV v1.0.35\n\n- 堆叠解堆改为 TapNow 新版三阶段动画：准备、飞散、交还真实节点，动画终点与成员平铺落点一致。\n- 解堆时按官方曲线逐层错峰移动并淡出遮罩，完成后显示成员类型图标与标题标签。\n- 解堆移动期间等待中的外部连线暂时隐藏，交还节点后恢复显示。\n- 同步更新此前尚未发布的 Agent 形象与设置、对话界面、消息操作、Markdown 表格与错误提示等改动。\n- 同步更新此前尚未发布的工具栏、小地图、亮暗主题、外扩编辑器、音频服务和历史记录相关改动。\r\n- 统一打光与多角度生成的提交链路：使用独立结果卡、原始提示词和单源图，失败时移除占位卡并显示错误，不再沿用旧直连接口。",
+  "pub_date": "2026-12-25T03:48:48Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.33/MagTV_1.0.33_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWR2OVo1SzlUbmhqZHZYYlB4QnRWTUpMNHl6RTBHQUZPU2s0UFMzWXZSenNaZWJrbkhXd3RocTlHVGI1dlhxZXhnOFVwQWYwcXh2Z29hUzJ5bk9jRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzMDIxCWZpbGU6TWFnVFZfMS4wLjMzX3g2NC1zZXR1cC5leGUKZExhVm5LaXpvbThMMHVOeEZkZlFSZG51V1FrcjM5UHFjU1N3WjF5SGdKVU1vTmpBR2xPUG9DcWFIVmx6c1BMZmwrOGxUVU9LZVg2NkdWVVYwOGJTQkE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVcwU1RTOW5jcWFwRHNIazJiT1c0QlluVHlsYUI3N21EVktFMWltVFQ0VmV2Q0haUzh0Znd2TlFIVXhLUkhUNzZ1YUZpb1BtWWFlS3E2N1VETGlPS0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwNTI4CWZpbGU6TWFnVFZfMS4wLjM1X3g2NC1zZXR1cC5leGUKL0tOK2tlQ3BsTThvSGZsbFZwVFBwZUUybVVCQUZ6ZEpLS2NyWmUybURUOUtEYys0NFUyYmVmWXFCeCtTYzNUZXZ6ZDZzUjNVdXIwSitEVCtIKy90RGc9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.35/MagTV_1.0.35_x64-setup.exe"
     }
   }
 }
