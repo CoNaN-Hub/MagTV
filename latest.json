@@ -1,7 +1,7 @@
 {
   "version": "1.0.37",
   "notes": "# MagTV v1.0.37\r\n\r\n- 对齐画布引用生成的节点顺序与新卡聚焦行为，固定节点卡左右连接出口。\r\n- 移除画布吉祥物及其快捷键，并修复亮色模式下节点卡左右“+”按钮的颜色对比。",
-  "pub_date": "2026-12-25T11:45:46Z",
+  "pub_date": "2026-12-25T11:57:54Z",
   "platforms": {
     "windows-x86_64": {
       "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.37/MagTV_1.0.37_x64-setup.exe",
