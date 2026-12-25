@@ -1,10 +1,10 @@
 {
   "version": "1.0.35",
   "notes": "# MagTV v1.0.35\n\n- 堆叠解堆改为 TapNow 新版三阶段动画：准备、飞散、交还真实节点，动画终点与成员平铺落点一致。\n- 解堆时按官方曲线逐层错峰移动并淡出遮罩，完成后显示成员类型图标与标题标签。\n- 解堆移动期间等待中的外部连线暂时隐藏，交还节点后恢复显示。\n- 同步更新此前尚未发布的 Agent 形象与设置、对话界面、消息操作、Markdown 表格与错误提示等改动。\n- 同步更新此前尚未发布的工具栏、小地图、亮暗主题、外扩编辑器、音频服务和历史记录相关改动。\r\n- 统一打光与多角度生成的提交链路：使用独立结果卡、原始提示词和单源图，失败时移除占位卡并显示错误，不再沿用旧直连接口。",
-  "pub_date": "2026-12-25T03:48:48Z",
+  "pub_date": "2026-12-25T05:15:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVcwU1RTOW5jcWFwRHNIazJiT1c0QlluVHlsYUI3N21EVktFMWltVFQ0VmV2Q0haUzh0Znd2TlFIVXhLUkhUNzZ1YUZpb1BtWWFlS3E2N1VETGlPS0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTcwNTI4CWZpbGU6TWFnVFZfMS4wLjM1X3g2NC1zZXR1cC5leGUKL0tOK2tlQ3BsTThvSGZsbFZwVFBwZUUybVVCQUZ6ZEpLS2NyWmUybURUOUtEYys0NFUyYmVmWXFCeCtTYzNUZXZ6ZDZzUjNVdXIwSitEVCtIKy90RGc9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVI3NktiS3BMZ1QrUWYyU3F0SGVndHlFR3FQQnpCdnRFNXZLOG5NRGpOWW03Vlp2a0J3MUppZVdhdFVwSU9uQmwyOXNvVmZXcy8zbXRqRDlSWmxINndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc1NzQ4CWZpbGU6TWFnVFZfMS4wLjM1X3g2NC1zZXR1cC5leGUKMkc2THYrc0pxakF2VUticVM3VWt2YnZjYkQ1bjBUZ1p6eEhybG5ZRk1jK083SWtIc1dQUWNFVXlscThYTzRHM1JtYy9SdzdMeUY2Vi9malhFSzEvRGc9PQo=",
       "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.35/MagTV_1.0.35_x64-setup.exe"
     }
   }
