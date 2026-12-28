@@ -1,11 +1,11 @@
 {
-  "version": "1.0.38",
-  "notes": "# MagTV v1.0.38\r\n\r\n- 修复 Agent 生图节点未连接到生成开始时选中的上游媒体节点的问题。",
-  "pub_date": "2026-12-25T12:31:55Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVM1R042R2d0dEwzYjgxbDM2L3hXKytIR0JaczluemtwWDZGd240MzhLWHBXL2JHRlB6MC9Ec3pRSEl1TVRIaGVFWHBnQWtUVGtOUDI5Zm9sRm5UUVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxOTE1CWZpbGU6TWFnVFZfMS4wLjM4X3g2NC1zZXR1cC5leGUKOS9LR09neTJoNmdNT1dTSWVtN1hFSldWcUtpL25pNzV5NXN4YVhJUTZKNTZ5UHMyWW9DYmRkMkdMM3VLdlVremRHK2ZSd2doTXRqVHRmb3kzUUxNRFE9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.38/MagTV_1.0.38_x64-setup.exe"
-    }
-  }
+    "version":  "1.0.39",
+    "notes":  "# MagTV v1.0.39\r\n\r\n- 移除过期的 jsDelivr 与 Gcore 自动更新源，更新检查改为直接读取 GitHub Release。\r\n- 对齐 Agent 对话消息、编辑态和画布空白卡聚焦行为。",
+    "pub_date":  "2026-12-28T03:46:35Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWJ5VzJDSUtwZkRvUnMzQ0dxTlhjSHlJUUw1S3p4dzRhNkpUOWdqVVBwMlVDbTRBU3hnRFh5MmxseTdSU2FQTjRzQmtUamVpeXVIWWpXM09tRTU4UFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI5NTk1CWZpbGU6TWFnVFZfMS4wLjM5X3g2NC1zZXR1cC5leGUKTWhwZ09ZcSs2cEw2aXd5NmtYRjF6V01DOG95dTFmS0pnZ3VXaVR2cG1tU1FBelpWc0QweWN1YkFwTlFiSDEvdlBNVW5XYlRrdENsNUV2WEZVTitzREE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.39/MagTV_1.0.39_x64-setup.exe"
+                                         }
+                  }
 }
