@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.39",
-    "notes":  "# MagTV v1.0.39\r\n\r\n- 移除过期的 jsDelivr 与 Gcore 自动更新源，更新检查改为直接读取 GitHub Release。\r\n- 对齐 Agent 对话消息、编辑态和画布空白卡聚焦行为。",
-    "pub_date":  "2026-12-28T03:46:35Z",
+    "version":  "1.0.42",
+    "notes":  "# MagTV v1.0.42\r\n\r\n- 视频模型参数目录新增 11 个条目，包括 Kling 4.x、PixVerse V6/V7、Seedance 2.6 Flash、Bach 1.0 Pro 和 Magi 2。\r\n- 更新 Seedance 2.6、Seedance 2.5 Flash、Flux 3.1 Video 和 Muse Video 2.0 的生成模式或参数配置。",
+    "pub_date":  "2026-12-28T09:56:40Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWJ5VzJDSUtwZkRvUnMzQ0dxTlhjSHlJUUw1S3p4dzRhNkpUOWdqVVBwMlVDbTRBU3hnRFh5MmxseTdSU2FQTjRzQmtUamVpeXVIWWpXM09tRTU4UFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI5NTk1CWZpbGU6TWFnVFZfMS4wLjM5X3g2NC1zZXR1cC5leGUKTWhwZ09ZcSs2cEw2aXd5NmtYRjF6V01DOG95dTFmS0pnZ3VXaVR2cG1tU1FBelpWc0QweWN1YkFwTlFiSDEvdlBNVW5XYlRrdENsNUV2WEZVTitzREE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.39/MagTV_1.0.39_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWEwYjNWY2VhTEhPTjU0T3NneitQaHEwT1F4RHhacnh0dHdVUThXNDZKTWxKOEg0U3JRZmZDcFQvL1ozcW9WWGlJS3ZEVTFLYzg5dWZwSnBWMDVRbHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxODAwCWZpbGU6TWFnVFZfMS4wLjQyX3g2NC1zZXR1cC5leGUKVy9WWEpHbnZ4Yk1Tb0JrMFlMK1hndnJKRjlEOVhYQVJrN2NMckhLUFBjOXd5K0hzNFNzRmowSjU0NHlMclRWRGZJTVp3MUFzQlBlSU41amFwWURaQVE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.42/MagTV_1.0.42_x64-setup.exe"
                                          }
                   }
 }
