@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.42",
-    "notes":  "# MagTV v1.0.42\r\n\r\n- 视频模型参数目录新增 11 个条目，包括 Kling 4.x、PixVerse V6/V7、Seedance 2.6 Flash、Bach 1.0 Pro 和 Magi 2。\r\n- 更新 Seedance 2.6、Seedance 2.5 Flash、Flux 3.1 Video 和 Muse Video 2.0 的生成模式或参数配置。",
-    "pub_date":  "2026-12-28T09:56:40Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWEwYjNWY2VhTEhPTjU0T3NneitQaHEwT1F4RHhacnh0dHdVUThXNDZKTWxKOEg0U3JRZmZDcFQvL1ozcW9WWGlJS3ZEVTFLYzg5dWZwSnBWMDVRbHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxODAwCWZpbGU6TWFnVFZfMS4wLjQyX3g2NC1zZXR1cC5leGUKVy9WWEpHbnZ4Yk1Tb0JrMFlMK1hndnJKRjlEOVhYQVJrN2NMckhLUFBjOXd5K0hzNFNzRmowSjU0NHlMclRWRGZJTVp3MUFzQlBlSU41amFwWURaQVE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.42/MagTV_1.0.42_x64-setup.exe"
-                                         }
-                  }
+  "version": "1.0.45",
+  "notes": "# MagTV v1.0.45\n\n- 更新视频模型目录及生成方式、比例、清晰度、时长控件和参考模式名称。\n- 按图片、视频、音频入参判断生成方式，修正禁用提示、首尾帧编辑和参考视频预览。\n- 修复部分视频节点创建失败，调整 Agent 对话字体。\n- 调整启动更新检查和画布右上角的重启更新入口。",
+  "pub_date": "2026-12-29T05:48:05Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.45/MagTV_1.0.45_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVc4aVF5RDlyWDFPNXhrKzFCMlpEYTdpSzFZM2NTRzExcUQxNVRFdmRLeXIvL3hNZkdnWEFrQjNHOWJ0RitZajZKaEQyc2FZcEo1OEg4MS9BQUo1SXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIzMjg1CWZpbGU6TWFnVFZfMS4wLjQ1X3g2NC1zZXR1cC5leGUKZ1htSXgvLzkwUG05ZERkR0R2YnJESkRZenJXbC95WllZUFFTaXhOdU0yeEpHbFlHZE5aTFkrelJwWEZaZ3FBZnJGbC9EaGNMQ0pPMjVlekNQeG9uQ2c9PQo="
+    }
+  }
 }
