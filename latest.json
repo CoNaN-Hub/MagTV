@@ -1,11 +1,11 @@
 {
-  "version": "1.0.45",
-  "notes": "# MagTV v1.0.45\n\n- 更新视频模型目录及生成方式、比例、清晰度、时长控件和参考模式名称。\n- 按图片、视频、音频入参判断生成方式，修正禁用提示、首尾帧编辑和参考视频预览。\n- 修复部分视频节点创建失败，调整 Agent 对话字体。\n- 调整启动更新检查和画布右上角的重启更新入口。",
-  "pub_date": "2026-12-29T05:48:05Z",
+  "version": "1.0.46",
+  "notes": "# MagTV v1.0.46\n\n- 对齐视频模型参考模式标签：Kling 4.5 Preview 为「多图参考」，Seedance 2.5 Draft 与 Seedance 2.6 Flash 为「全能参考」。\n- 保留 v1.0.45 的视频能力、入参校验、时长控件、参考预览、Agent 字体和更新入口修正。",
+  "pub_date": "2026-12-29T06:33:18Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.45/MagTV_1.0.45_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVc4aVF5RDlyWDFPNXhrKzFCMlpEYTdpSzFZM2NTRzExcUQxNVRFdmRLeXIvL3hNZkdnWEFrQjNHOWJ0RitZajZKaEQyc2FZcEo1OEg4MS9BQUo1SXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIzMjg1CWZpbGU6TWFnVFZfMS4wLjQ1X3g2NC1zZXR1cC5leGUKZ1htSXgvLzkwUG05ZERkR0R2YnJESkRZenJXbC95WllZUFFTaXhOdU0yeEpHbFlHZE5aTFkrelJwWEZaZ3FBZnJGbC9EaGNMQ0pPMjVlekNQeG9uQ2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWFvV0pXTDkrY25FRnZ2M1ZBcGdYN2QxV1RSU3I2RnJKeDlMckF2OG8vdk5JS0hNUHFOczFPVnZEWTFIOUpEcnZ1ZWs3SkNmQUl2dDVpOEdBTndkMmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI1OTk4CWZpbGU6TWFnVFZfMS4wLjQ2X3g2NC1zZXR1cC5leGUKQVVpZkN0a0FCc1NiRE5PaW5YbEtQNnh2em1WaDV2QUpqMDIyL09ZWU5zeTd2UlJ5anlBQ0htSExVcGRYVnRITUlBbHRLSzdpVVV0dUtVbjRDQzFlRFE9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.46/MagTV_1.0.46_x64-setup.exe"
     }
   }
 }
