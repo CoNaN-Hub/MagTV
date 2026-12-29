@@ -1,11 +1,11 @@
 {
-  "version": "1.0.48",
-  "notes": "# MagTV v1.0.48\n\n- 更新“关于 MagTV”版本信息行的检查、自动下载进度、安装状态和重启入口；移除画布更新条。\n- 调整土豆视频 SKU 的分辨率和计费处理，补充 Kling 4.5 Preview 多图参考及 HappyWan 自适应比例；happywan-video 使用 HappyWan 参数面板。\n- 添加 Magi 2 和 HappyWan 系列图标，清理 QQ 群号及复制提示。",
-  "pub_date": "2026-12-29T08:50:03Z",
+  "version": "1.0.49",
+  "notes": "# MagTV v1.0.49\n\n- 修正 HappyWan 与 Magi 2 模型按钮图标颜色处理，使其在亮色和暗色模式下与 Wan、Seedance 保持一致。",
+  "pub_date": "2026-12-29T09:15:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVRlMUlpa3V3aytZOWs4K2VYclNhWmZ5cE50MjBOKzRqVlNnTTliOVVHeEcrOGtEU3Vldm5hWGVpOW5MdlpxZmtnKzcySUdKckVudHRJR3ZWV0NMa2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM0MjAzCWZpbGU6TWFnVFZfMS4wLjQ4X3g2NC1zZXR1cC5leGUKT3l1MjdSYlUzMlNRWVdzQVpBTk9SdDc4TEhQb1g2TXZvdnRNK2pXNVdXRm1ZcW0yamxpYlc1MVc5TVdNVy9Kb1BLenRsaC9PUVRMVkRYc0NXbkFJRGc9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.48/MagTV_1.0.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVVyVFphZC9IVFBiOW9qZFJWN016L0ZFU2RFdXdob1hUUWJxZVEvWURsZHUrQXdnMzI1UXd2U1FJL0JzUnhKQXpSMWd3dkVzNlRGZkljSnZtZ2RvendVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM1NzA5CWZpbGU6TWFnVFZfMS4wLjQ5X3g2NC1zZXR1cC5leGUKWWhFb2xnamNLeVdXRDRkdGhzei9oWW5RWWsxd01CRTZ5V0ZLdXhrS2lzVEYzODRNbFJFZ3lBcndoWTRGdDNCeS83TTl6U2FsVnBqSjNFbHlFMkhRQmc9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.49/MagTV_1.0.49_x64-setup.exe"
     }
   }
 }
