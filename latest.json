@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.56",
-    "notes":  "MagTV v1.0.56\n\n- 修复土豆视频协议使用 tudouResolution 时被变量白名单拦截的问题。\n- 补充土豆异步和对话视频协议校验，确保分辨率参数可以正常提交。",
-    "pub_date":  "2026-12-30T08:40:36Z",
+    "version":  "1.0.57",
+    "notes":  "MagTV v1.0.57\n\n- 修复 HappyWan 输入视频参考时仍发送 happywan SKU 的问题，自动改用土豆要求的 happywan-video。\n- 保持纯文生视频及 HappyWan C 等独立 SKU 的原有路由。",
+    "pub_date":  "2026-12-30T09:00:45Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVFZaHdvcU0zTUVVeWJXaUtTOHJPOVRBNUlad1lJT0xPTDZ4OEtMcEFBQ0RyaEgra3J4ZVFlZW9yUGIvT1V3Y1BNam9QQ3k4TGdqWXF4aGczWGUxU3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIwMDM2CWZpbGU6TWFnVFZfMS4wLjU2X3g2NC1zZXR1cC5leGUKRVlwaXFsUEJpRFlqVUpKQXR3amFYcE9oNGVEQmJjWkwvTXBOWnNPVzhZazZHNnp0c01MOU0xNTV0Z3hVdUthSVpiUEQyQnRnVVljUWpFVFNYOFV0Q1E9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.56/MagTV_1.0.56_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWNoeFd3VE1kdVF3dEhhQVFzbnEwYW5pdVZwRWNHeW5KeWNlcUpIdXlSY1JPR0JPSS80RzFuQlY2SXd2WEd1K21yb3VHOExoVDRXTmFDSmJUWVN5c1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMjQ1CWZpbGU6TWFnVFZfMS4wLjU3X3g2NC1zZXR1cC5leGUKTW9BdmFWVkJWTVZDSUEyRWZ6bGRRQnl3TnJqREhZVWQxdVo3OXVTWUdzM2tKa3AzUlRpaHdLSERXREUxUmJCbkZyOGpqZEJ6czVmd04xTjRsdENHREE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.57/MagTV_1.0.57_x64-setup.exe"
                                          }
                   }
 }
