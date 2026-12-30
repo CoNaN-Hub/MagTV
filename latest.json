@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.58",
-    "notes":  "MagTV v1.0.58\n\n- 修复 HappyWan / HappyWan C 带视频参考时的土豆模型路由。\n- 修复 Wan 3.0 和 Wan 3.0 Fast 带视频参考时的模型路由，自动使用 wan3.0-video。\n- 保持纯文生视频使用原模型 SKU。",
-    "pub_date":  "2026-12-30T09:18:43Z",
+    "version":  "1.0.59",
+    "notes":  "MagTV v1.0.59\n\n- 修复土豆视频模型请求错误替换计费 SKU 的问题。\n- 保留 HappyWan C、Seedance C、Kling C 等厂商型号 ID。\n- 对不支持视频参考的 Wan 3.0 / Wan 3.0 Fast 在提交前提示，不再自动切换收费型号。\n- 补充土豆视频模型 SKU 保留测试。",
+    "pub_date":  "2026-12-30T10:10:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWZIUDltUi9USWFXTk9PN3V3dVV5WnlydXFuRW9oaGMwNm5rN3I0ek1vdUFlUkpyb2UwbnhmVVZ3UVFZVUg1dzNKRnY2cFhJb2l0S2Q1TXhoTjB2NkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIyMzIzCWZpbGU6TWFnVFZfMS4wLjU4X3g2NC1zZXR1cC5leGUKTmNQcFBlOGxTdjNxU1preXY4Q05UVWpxRzBxTGtUU1VWcHQ3ZzRiNEhyaGlCR21WdTFCUWM3LzgzNWxJbVl3U0R5V3A4eG9pNVdrWW5vdExoMHVQQ2c9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.58/MagTV_1.0.58_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVMwY0VQWFZXLzhUOE1RdStxZnpDN2lOd1BDS2xzYjcvSVVBTkNpWlVDb1g0NGs4RjJNZTlwRExDcGlVTDZmaU9MUy9RUHdyVXl5TmRFUktETm9hdlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1NDE1CWZpbGU6TWFnVFZfMS4wLjU5X3g2NC1zZXR1cC5leGUKSkxBdjBVVE04WW00aGZqSE9SekhYM2UzdEdHQVF2SGF3bW1LaWhmWHhmVC9QOFZaeGwzN1NxbHg0S3RiaGlSR1huR2lZSVl5aHpYUm1IaU9sSjNyREE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.59/MagTV_1.0.59_x64-setup.exe"
                                          }
                   }
 }
