@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.66",
-    "notes":  "MagTV v1.0.66\n\n- 修复土豆厂商 HappyWan C（`happywan-c`）视频任务完成后提示「模型任务完成但未返回配置的结果」的问题：兼容其完成响应把视频地址放在 `data.result.images[].url` 的结构。\n- 已保留的土豆视频续查记录在重新打开项目时自动按新结果结构继续查询并落图。\n- 标题栏「重启更新」按钮前的刷新图标略微缩小，与文字比例更协调。",
-    "pub_date":  "2026-12-31T08:18:31Z",
+    "version":  "1.0.67",
+    "notes":  "MagTV v1.0.67\n\n- 修复土豆 `happywan-c` 带参考视频时报 400「happywan 不支持视频参考」的问题：带视频/音频参考时自动改用网关支持的 `happywan-video` SKU 提交，纯文本与仅图片参考仍使用 `happywan-c`。\n- 标题栏「重启更新」按钮的文字与刷新图标统一改为黑色。",
+    "pub_date":  "2026-12-31T08:56:52Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVhaR3lKVms2Qk1xeTFyck9adk9QcUtyb3dscGROdXpuMmxMV3U2d3Vhb052STRZS2loRE94N2xzaDFyWjgrSFQ1Q3NZOW41RmxabUFoZjZUN1puT3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA1MTExCWZpbGU6TWFnVFZfMS4wLjY2X3g2NC1zZXR1cC5leGUKOXdzMTZBamRMNWlIRGlFbzA3MDY2ZFZWd25PTlpIbGJvSXFwMXdyK3YwNXVud0xVU08vV2lSSFBCSTgzVEtiRmc0aTBKbkEzb3ZkaWJhZlVlODBBREE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.66/MagTV_1.0.66_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVgwQ3N1T2FvbzBzcWwvMGJuUjROajNzeUJwT00yOVlmalZRZHUzNm82Z0dVR2FaemFWZXJXWkhjRTlhVW1FMURpRHJOek5pdnRTbFVWZDhnZll4MHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA3NDEyCWZpbGU6TWFnVFZfMS4wLjY3X3g2NC1zZXR1cC5leGUKWDRzLy9jTDN0STErSDlkYlJmank1eW80VFp6ZTZoOWpDR1lzTDFnb29hYTZuY1dxOHlPMFBTU0JjdHAweHBtOEg2WHhvcVF5SExORTNuM3JSNTZEQ0E9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.67/MagTV_1.0.67_x64-setup.exe"
                                          }
                   }
 }
