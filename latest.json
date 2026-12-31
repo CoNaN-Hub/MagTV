@@ -1,11 +1,11 @@
 {
-  "version": "1.0.62",
-  "notes": "MagTV v1.0.62\n\n- 修复通用 API 视频节点残留旧 `workflowId` 时，提交参数被误按本地工作流补齐并强制写成 `720p` 的问题。\n- Kling 4.5 Preview C 选择“样片”（`480p`）后，提交请求会稳定携带 `resolution: 480p`，不再触发上游“不支持 720p”错误。\n- 同类通用视频节点统一保留面板选择的分辨率，不再注入旧版 `720p` 默认值。",
-  "pub_date": "2026-12-31T03:38:12Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWNMK1A4TGcrS1JkV3ZhejUyL1lmdmUvSE1velFTak1zS1VvMzJFSk1mQU9lTEJEekR0Y1l1MWh1WUl1Nm01WWF1dWtkNVJlYktrUHptV3ZhZFZhMUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg4MjkyCWZpbGU6TWFnVFZfMS4wLjYyX3g2NC1zZXR1cC5leGUKMjFYVDJmN09Ed0NSNEUzQUJMUm96UWJFY2dQV2plak1QRG5ud2Q5T3Z5WFVmcm5lWW9NeCtYZHQrYU83N2FYQkNPbVhXRzRWVzJqeHpvc1AzWmhFQVE9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.62/MagTV_1.0.62_x64-setup.exe"
-    }
-  }
+    "version":  "1.0.63",
+    "notes":  "MagTV v1.0.63\n\n- 新增 BeeTV 厂商接入：支持 `beeftv.cn` / `api.beeftv.cn` 的余额查询、积分换算与充值跳转。\n- BeeTV 图片生成改用专属协议，参考图通过 `image` URL 数组提交，Seedream 系列与 qwen-image-3.5 的参考图入参均可正常生效。\n- 修正 BeeTV Seedream 5.5 / 5.0 Pro / Flash / Lite 与 qwen-image-3.5 的尺寸、比例与参考图能力，提交时不再因参数不匹配报错。\n- BeeTV 价格按官网目录的 CNY 分档价目换算为积分展示，余额页读取钱包可用金额。\n- 仅调整 BeeTV 厂商逻辑，土豆及其他原有厂商行为保持不变。",
+    "pub_date":  "2026-12-31T04:40:46Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVcwYWlpU0dRa1dlTlZaa0VhU2wrSTFTYXZ3Z3Q1OUJocFBoT1F5QXRzR3JWZWN6V1kzU2hUNkF4Q0E5Q0JVYXl5SDQrSEoydFVwOXdDUFdyMCtZVmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDQ2CWZpbGU6TWFnVFZfMS4wLjYzX3g2NC1zZXR1cC5leGUKWDNmS0NPdXRNcUd3UXF0Q2prSmZaRHI3WVVBdERXQytLNUVKSHYwcGVicDNvcEFvYS81cjh6cDdySjl4UGs0S2hOS1dVd3E2YVU5TDA3bUd4WUUzQ1E9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.63/MagTV_1.0.63_x64-setup.exe"
+                                         }
+                  }
 }
