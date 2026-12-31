@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.65",
-    "notes":  "MagTV v1.0.65\n\n- 修复 BeeTV Seedream 5.5 / qwen-image-3.5 参考图报「上游拉取超时」或「链接已失效」的问题。\n- BeeTV 参考素材改为先上传到 BeeTV 站内素材存储（`/v1/media/uploads` → COS → `/complete`），再使用 24 小时有效的站内引用链接提交，避免公共图床被上游拉取失败。\n- 图片与视频参考图统一使用该上传链路；已经是 BeeTV 站内引用链接的素材直接复用。\n- 仅调整 BeeTV 厂商逻辑，土豆及其他原有厂商行为保持不变。",
-    "pub_date":  "2026-12-31T05:56:10Z",
+    "version":  "1.0.66",
+    "notes":  "MagTV v1.0.66\n\n- 修复土豆厂商 HappyWan C（`happywan-c`）视频任务完成后提示「模型任务完成但未返回配置的结果」的问题：兼容其完成响应把视频地址放在 `data.result.images[].url` 的结构。\n- 已保留的土豆视频续查记录在重新打开项目时自动按新结果结构继续查询并落图。\n- 标题栏「重启更新」按钮前的刷新图标略微缩小，与文字比例更协调。",
+    "pub_date":  "2026-12-31T08:18:31Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWFzbTRuQnJhWEJLdTFZVW1kbmYzVHYwUm5BeEd5RXdaZnVsTVpzZWIxUXNhVmQ5cVMrelZpdFJvYzBEOFcxSGl6S041WG5TWXFtK3VjejBHMk0xaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2NTcwCWZpbGU6TWFnVFZfMS4wLjY1X3g2NC1zZXR1cC5leGUKbXFRQ3AwNkYwOWdTL1I3K094S3lSSit4KzluTlRzZU9UYnpHRk1wbUNGMEppbXBZM1VjU2tlK2Y1SSsvWEkwZXAwWnZMeXJVcFpRQ3pyWGpyZ1I5REE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.65/MagTV_1.0.65_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVhaR3lKVms2Qk1xeTFyck9adk9QcUtyb3dscGROdXpuMmxMV3U2d3Vhb052STRZS2loRE94N2xzaDFyWjgrSFQ1Q3NZOW41RmxabUFoZjZUN1puT3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA1MTExCWZpbGU6TWFnVFZfMS4wLjY2X3g2NC1zZXR1cC5leGUKOXdzMTZBamRMNWlIRGlFbzA3MDY2ZFZWd25PTlpIbGJvSXFwMXdyK3YwNXVud0xVU08vV2lSSFBCSTgzVEtiRmc0aTBKbkEzb3ZkaWJhZlVlODBBREE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.66/MagTV_1.0.66_x64-setup.exe"
                                          }
                   }
 }
