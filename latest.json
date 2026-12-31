@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.59",
-    "notes":  "MagTV v1.0.59\n\n- 修复土豆视频模型请求错误替换计费 SKU 的问题。\n- 保留 HappyWan C、Seedance C、Kling C 等厂商型号 ID。\n- 对不支持视频参考的 Wan 3.0 / Wan 3.0 Fast 在提交前提示，不再自动切换收费型号。\n- 补充土豆视频模型 SKU 保留测试。",
-    "pub_date":  "2026-12-30T10:10:15Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVMwY0VQWFZXLzhUOE1RdStxZnpDN2lOd1BDS2xzYjcvSVVBTkNpWlVDb1g0NGs4RjJNZTlwRExDcGlVTDZmaU9MUy9RUHdyVXl5TmRFUktETm9hdlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1NDE1CWZpbGU6TWFnVFZfMS4wLjU5X3g2NC1zZXR1cC5leGUKSkxBdjBVVE04WW00aGZqSE9SekhYM2UzdEdHQVF2SGF3bW1LaWhmWHhmVC9QOFZaeGwzN1NxbHg0S3RiaGlSR1huR2lZSVl5aHpYUm1IaU9sSjNyREE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.59/MagTV_1.0.59_x64-setup.exe"
-                                         }
-                  }
+  "version": "1.0.60",
+  "notes": "MagTV v1.0.60\n\n- 修复土豆视频模型被错误提交到 Chat Completions 导致生成失败的问题。\n- 全部土豆视频型号统一改走官方异步视频接口与任务轮询，并保留按次计费 SKU。\n- 按土豆文档修正各型号的素材字段、首尾帧、音视频参考、比例、分辨率与时长限制。\n- 图片、视频、音频参考在提交前转换为公网 URL；兼容旧版保存的错误协议与自定义土豆连接地址。",
+  "pub_date": "2026-12-31T02:50:35Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWZhWC9uWTNNdnNxL1E2L3RoY2RLd05KQXJ4NDI2U1J2U3g2dWZqR2lhc2t4U1puRExGQS9LRnRNVjB4TkN6YzZjZDBmWURBMG80QjhHYnMwdUt5NVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg1NDM1CWZpbGU6TWFnVFZfMS4wLjYwX3g2NC1zZXR1cC5leGUKbDFYN3gxZi9iTGN1ZTk0VzJmSG1nTHlDRGU2ekFsN08wdTcvYVVWeTUrS2ZqdG1JbkxFNnJabGtoczJYNzNiZWU4OVVzL2JhbUJFMjRYTHFOb2ZiQUE9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.60/MagTV_1.0.60_x64-setup.exe"
+    }
+  }
 }
