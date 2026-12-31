@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.63",
-    "notes":  "MagTV v1.0.63\n\n- 新增 BeeTV 厂商接入：支持 `beeftv.cn` / `api.beeftv.cn` 的余额查询、积分换算与充值跳转。\n- BeeTV 图片生成改用专属协议，参考图通过 `image` URL 数组提交，Seedream 系列与 qwen-image-3.5 的参考图入参均可正常生效。\n- 修正 BeeTV Seedream 5.5 / 5.0 Pro / Flash / Lite 与 qwen-image-3.5 的尺寸、比例与参考图能力，提交时不再因参数不匹配报错。\n- BeeTV 价格按官网目录的 CNY 分档价目换算为积分展示，余额页读取钱包可用金额。\n- 仅调整 BeeTV 厂商逻辑，土豆及其他原有厂商行为保持不变。",
-    "pub_date":  "2026-12-31T04:40:46Z",
+    "version":  "1.0.64",
+    "notes":  "MagTV v1.0.64\n\n- 修复 BeeTV 图片模型能力：Seedream 5.5 / 5.0 Pro / Flash 比例面板不再出现「自适应」，分辨率支持 1K / 1.5K / 2K；qwen-image-3.5 恢复完整比例选择。\n- BeeTV 图片模型新增「透明背景」开关，开启后请求自动携带 `background=transparent` 与 `output_format=png`。\n- 接入 BeeTV 视频模型：`happywan`、`happywan-prime`、`kling-4.5-preview`，按 BeeTV `/v1/media/tasks` 异步协议提交与轮询。\n- 视频模型同步解析分辨率、比例、时长与参考素材上限，Kling 自动归一化首帧 / 尾帧。\n- 视频价格按秒接入积分预估：HappyWan 720p 5 秒 240 积分、HappyWan Prime 1080p 5 秒 800 积分、Kling 4.5 Preview 1080p 5 秒 600 积分。\n- 仅调整 BeeTV 厂商逻辑，土豆及其他原有厂商行为保持不变。",
+    "pub_date":  "2026-12-31T05:20:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVcwYWlpU0dRa1dlTlZaa0VhU2wrSTFTYXZ3Z3Q1OUJocFBoT1F5QXRzR3JWZWN6V1kzU2hUNkF4Q0E5Q0JVYXl5SDQrSEoydFVwOXdDUFdyMCtZVmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyMDQ2CWZpbGU6TWFnVFZfMS4wLjYzX3g2NC1zZXR1cC5leGUKWDNmS0NPdXRNcUd3UXF0Q2prSmZaRHI3WVVBdERXQytLNUVKSHYwcGVicDNvcEFvYS81cjh6cDdySjl4UGs0S2hOS1dVd3E2YVU5TDA3bUd4WUUzQ1E9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.63/MagTV_1.0.63_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVpwbGljRjhtSmYvMVRFbUZnVC95aHpNampGZ1RVSm51bFl2MkM3aWJuOEFqYW9HdFJTaWNJeVViMHBTekdOa2g5Y3pxQ0tublNRZlJ5VGhpODIrbkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk0NDQ5CWZpbGU6TWFnVFZfMS4wLjY0X3g2NC1zZXR1cC5leGUKbkRoemkwK2VTMXE2Y1lCZEo1M1VzK0FZaW9LSHBOem00MnNBRXk3MzJRZjBtakJyT0hQTEd6NGNRVWlsaWlpVkV4TUlXVG9Sc0JhY1RVSWVwRzFyREE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.64/MagTV_1.0.64_x64-setup.exe"
                                          }
                   }
 }
