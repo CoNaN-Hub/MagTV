@@ -1,11 +1,11 @@
 {
-  "version": "1.0.61",
-  "notes": "MagTV v1.0.61\n\n- Muse Video 2 系列模型图标替换为提供的 Meta 线性 Logo。\n- 视频生成时长输入框移除额外白色焦点轮廓，与官方输入框焦点样式一致。\n- 修复土豆视频任务完成后仅返回兼容字段 `data.result.videos[].url` 时提示“未返回配置的结果”的问题，同时继续优先读取 `data.result.video_url`。\n- 修正模型目录中嵌套的比例与分辨率选项展开，确保 Seedance 2.5、PixVerse V7 等模型的面板档位完整显示。\n- 保留土豆视频提交前的本地能力校验，HappyWan 等不支持视频参考的型号不会提交到上游。",
-  "pub_date": "2026-12-31T03:20:06Z",
+  "version": "1.0.62",
+  "notes": "MagTV v1.0.62\n\n- 修复通用 API 视频节点残留旧 `workflowId` 时，提交参数被误按本地工作流补齐并强制写成 `720p` 的问题。\n- Kling 4.5 Preview C 选择“样片”（`480p`）后，提交请求会稳定携带 `resolution: 480p`，不再触发上游“不支持 720p”错误。\n- 同类通用视频节点统一保留面板选择的分辨率，不再注入旧版 `720p` 默认值。",
+  "pub_date": "2026-12-31T03:38:12Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.61/MagTV_1.0.61_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWVpNWxpUklXaHU4R3N5TmdXRWd0bDlxblQxcTN3Ylo5RW5SWllXWkNpVmRKQXhXQjQreGtmODFybkVQOEp2YmFWN1lxSzVJeXhWRVNCdUFtWFRlRGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3MjA2CWZpbGU6TWFnVFZfMS4wLjYxX3g2NC1zZXR1cC5leGUKNFhsTzdRRnEzZ1R3Z2ZSbzlONzhDbUN1cjhOUnJBNm45ZUFLQmdzbTEyM2NpWnJXL3NTRTQ3WitQTmQ4TkhTYXBpT3poVXk4VmR3VHVSei9GNkdvQmc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWNMK1A4TGcrS1JkV3ZhejUyL1lmdmUvSE1velFTak1zS1VvMzJFSk1mQU9lTEJEekR0Y1l1MWh1WUl1Nm01WWF1dWtkNVJlYktrUHptV3ZhZFZhMUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg4MjkyCWZpbGU6TWFnVFZfMS4wLjYyX3g2NC1zZXR1cC5leGUKMjFYVDJmN09Ed0NSNEUzQUJMUm96UWJFY2dQV2plak1QRG5ud2Q5T3Z5WFVmcm5lWW9NeCtYZHQrYU83N2FYQkNPbVhXRzRWVzJqeHpvc1AzWmhFQVE9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.62/MagTV_1.0.62_x64-setup.exe"
     }
   }
 }
