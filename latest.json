@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.67",
-    "notes":  "MagTV v1.0.67\n\n- 修复土豆 `happywan-c` 带参考视频时报 400「happywan 不支持视频参考」的问题：带视频/音频参考时自动改用网关支持的 `happywan-video` SKU 提交，纯文本与仅图片参考仍使用 `happywan-c`。\n- 标题栏「重启更新」按钮的文字与刷新图标统一改为黑色。",
-    "pub_date":  "2026-12-31T08:56:52Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVgwQ3N1T2FvbzBzcWwvMGJuUjROajNzeUJwT00yOVlmalZRZHUzNm82Z0dVR2FaemFWZXJXWkhjRTlhVW1FMURpRHJOek5pdnRTbFVWZDhnZll4MHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA3NDEyCWZpbGU6TWFnVFZfMS4wLjY3X3g2NC1zZXR1cC5leGUKWDRzLy9jTDN0STErSDlkYlJmank1eW80VFp6ZTZoOWpDR1lzTDFnb29hYTZuY1dxOHlPMFBTU0JjdHAweHBtOEg2WHhvcVF5SExORTNuM3JSNTZEQ0E9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.67/MagTV_1.0.67_x64-setup.exe"
-                                         }
-                  }
+  "version": "1.0.70",
+  "notes": "MagTV v1.0.70\n\n- 图片、视频和文本模型选择弹窗接入 104 条模型说明。\n- 模型说明使用 LibTV 动效：悬浮时名称上移、说明淡入，并支持键盘聚焦和减少动态效果。\n- 模型说明按真实调用 ID、厂商前缀、异步/日期/预览后缀和官方展示名精确匹配，未列入清单的模型继续使用现有官方说明。",
+  "pub_date": "2027-01-01T09:33:48Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVJIWDVvb2ZsTkJRUWpCblhLTWs2bzhvYUNKTDBrVzh0dGFGRExhVjRpK2RmNFlMMiswRWxXMTlFQjBGWHV6YUQvOFpjbGdNYVFCWDg0eWpjQzBxMGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk2MDI4CWZpbGU6TWFnVFZfMS4wLjcwX3g2NC1zZXR1cC5leGUKVzI5cXVvL0w1UUFBWStVOFlUN284V1lKbklrb1R6YTZEZGdtWjZmdXVBa2xqK3NrTFc4ZzZqTUVjSm5TczB1ZHBpdUlzdERZRnZEaVVvT2xKVEYzQmc9PQo=",
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.70/MagTV_1.0.70_x64-setup.exe"
+    }
+  }
 }
