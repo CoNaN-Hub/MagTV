@@ -1,11 +1,11 @@
 {
-  "version": "1.0.71",
-  "notes": "MagTV v1.0.71\n\n- 模型选择弹窗对齐 TapNow V2：280px 宽、12px 圆角、无模糊、1px 细描边与 16% 黑色阴影。\n- 弹窗默认与“选择模型”按钮左缘对齐并保持 8px 间距；列表 8px 内边距、4px 行距。\n- 模型 hover 底色与圆角对齐 TapNow V2；选中行使用对应选中底色。\n- 选中模型的白色圆底对号移到行首左侧，槽位常驻，左右留白对称。\n- 补齐并修正图片、视频模型说明，覆盖 Seedance、Magi、Kling、HappyWan、Grok、Gemini Omni 等变体。\n- 已选择模型时，模型按钮悬浮提示改为显示当前模型名，未选择时才显示“选择一个模型”。",
-  "pub_date": "2027-01-01T10:49:43Z",
+  "version": "1.0.72",
+  "notes": "MagTV v1.0.72\n\n- 模型选择弹窗移除选中对号，模型行恢复与 TapNow V2 一致的左右对称内边距。\n- 模型图标与文字的左缘间距、行内 gap 保持与 TapNow V2 一致，不再为对号预留右侧槽位。\n- “你已停止本次回复”分隔线移到消息气泡外侧，横线占满整行，上下间距改为 16px，与 TapNow V2 一致。\n- 消息操作栏与表情行沿用固定 28px 槽位，不悬浮时已预留完整间距，悬浮时不跳动。",
+  "pub_date": "2027-01-01T11:12:01Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.71/MagTV_1.0.71_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWFBOTlWZThacXVvVElYVmdDS2EyKytLLzRhVjhxOHJ3aTIwNjNtc0p2TTZiTzF1aG96YkJJeWo2Y0kxL2x4VXFISUJNYXhKTUgrbzJkNDBQOUZlNXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwNTgzCWZpbGU6TWFnVFZfMS4wLjcxX3g2NC1zZXR1cC5leGUKbVkzL2hzWWlkNkZQcCtVR3JuWHpackY2TEZMSE1TUlh1Ryt2S0Y5MlZDaC9qc1hnckY0VmVVMHVTWjBWNkVoUzU1Q2xNZmd2cFlZdUxrVVdNKzcxRGc9PQo="
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.72/MagTV_1.0.72_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWZ0ZjRmV1FVa0JYR1BWaGxDNzZxTjFsWlVTdlcrblZrc0U4QU81cFpzdlRCT3VqUFNVSTVRQmVsMUpWTVNPQ0VhU05FdVpsMzhiUTdtU1p3TzVqaHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAxOTIxCWZpbGU6TWFnVFZfMS4wLjcyX3g2NC1zZXR1cC5leGUKdzZnakFqWGRTZ0FrRzhvbEtFWnlxNHpITndlckVhSUZJMGFiUmlXaGxKRXdKZHpHYUsrY2Jsb3NNWk5LT1RXTjBVUlcrdEYybEhyeDJ4QkdwSnIzQ0E9PQo="
     }
   }
 }
