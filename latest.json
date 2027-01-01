@@ -1,11 +1,11 @@
 {
-  "version": "1.0.70",
-  "notes": "MagTV v1.0.70\n\n- 图片、视频和文本模型选择弹窗接入 104 条模型说明。\n- 模型说明使用 LibTV 动效：悬浮时名称上移、说明淡入，并支持键盘聚焦和减少动态效果。\n- 模型说明按真实调用 ID、厂商前缀、异步/日期/预览后缀和官方展示名精确匹配，未列入清单的模型继续使用现有官方说明。",
-  "pub_date": "2027-01-01T09:33:48Z",
+  "version": "1.0.71",
+  "notes": "MagTV v1.0.71\n\n- 模型选择弹窗对齐 TapNow V2：280px 宽、12px 圆角、无模糊、1px 细描边与 16% 黑色阴影。\n- 弹窗默认与“选择模型”按钮左缘对齐并保持 8px 间距；列表 8px 内边距、4px 行距。\n- 模型 hover 底色与圆角对齐 TapNow V2；选中行使用对应选中底色。\n- 选中模型的白色圆底对号移到行首左侧，槽位常驻，左右留白对称。\n- 补齐并修正图片、视频模型说明，覆盖 Seedance、Magi、Kling、HappyWan、Grok、Gemini Omni 等变体。\n- 已选择模型时，模型按钮悬浮提示改为显示当前模型名，未选择时才显示“选择一个模型”。",
+  "pub_date": "2027-01-01T10:49:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVJIWDVvb2ZsTkJRUWpCblhLTWs2bzhvYUNKTDBrVzh0dGFGRExhVjRpK2RmNFlMMiswRWxXMTlFQjBGWHV6YUQvOFpjbGdNYVFCWDg0eWpjQzBxMGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk2MDI4CWZpbGU6TWFnVFZfMS4wLjcwX3g2NC1zZXR1cC5leGUKVzI5cXVvL0w1UUFBWStVOFlUN284V1lKbklrb1R6YTZEZGdtWjZmdXVBa2xqK3NrTFc4ZzZqTUVjSm5TczB1ZHBpdUlzdERZRnZEaVVvT2xKVEYzQmc9PQo=",
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.70/MagTV_1.0.70_x64-setup.exe"
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.71/MagTV_1.0.71_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWFBOTlWZThacXVvVElYVmdDS2EyKytLLzRhVjhxOHJ3aTIwNjNtc0p2TTZiTzF1aG96YkJJeWo2Y0kxL2x4VXFISUJNYXhKTUgrbzJkNDBQOUZlNXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwNTgzCWZpbGU6TWFnVFZfMS4wLjcxX3g2NC1zZXR1cC5leGUKbVkzL2hzWWlkNkZQcCtVR3JuWHpackY2TEZMSE1TUlh1Ryt2S0Y5MlZDaC9qc1hnckY0VmVVMHVTWjBWNkVoUzU1Q2xNZmd2cFlZdUxrVVdNKzcxRGc9PQo="
     }
   }
 }
