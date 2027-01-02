@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.76",
-    "notes":  "MagTV v1.0.76\n\n- 对齐 TapNow V2 生成确认卡协议：请求字段改为 `request_json.model` 与 `references[]`，兼容读取旧卡片。\n- 参考节点改为仅取自当前消息显式引用与上下文，不再隐式混入画布选中节点或最近消息。\n- 生成确认模式按会话持久化，切换后在新消息与重开面板时保持一致。\n- 生图工具补齐 `quality` 参数，视频工具补齐 `generateAudio` 参数，确认卡与底层请求同步传递。",
-    "pub_date":  "2027-01-02T09:07:47Z",
+    "version":  "1.0.77",
+    "notes":  "MagTV v1.0.77\n\n- 对齐 TapNow V2 Agent 模型弹层 hover 底色与圆角，改为 `accent` 语义（`#2e2e2e` 70% / 85%）。\n- 图片生成确认卡在未指派模型时动态显示清晰度选项，选中模型后带出该模型默认清晰度并可切换写入 `image_size`。\n- 统一节点引用解析：`@{node-id}`、`@{node-id:label}`、`{{node/node-id}}`、`{{node_id:node-id}}` 均可渲染为节点芯片。\n- Agent 生图自动连线同步支持上述节点引用，并合并工具提示词中的参考节点。\n- 消息 hover 蓝框不再包含顶部工具摘要；普通复制只复制正文并还原节点标题，复制为 Markdown 保留原文。\n- 生图提示词约束新增要求：直接描述具体画面与修改项，不使用“保守”“适度”等含糊措辞。",
+    "pub_date":  "2027-01-02T10:39:59Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWZzM3JvYmg5NW42ejl1TGpHWVB3Ump5QjVPNzAzNHpoK09WV3dRVG9vci91R1d6ZHpmaHppdnRBdG4xemhFN1BCUnMrMGNPekVUeW02UWJ3SDhlUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwODY3CWZpbGU6TWFnVFZfMS4wLjc2X3g2NC1zZXR1cC5leGUKQ2l2WlVZb3JrVXJnNlBKcEVibGdmRWxzSDRYMWlOZitPTU9IODZQZ05VU21ONllzZnZYRGs0NEcwUW5hV1JxbDA3cFNrTVNKS0lnUWNCR3pIdGlEQkE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.76/MagTV_1.0.76_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVVhREttMDFrc1lEeEszL1ZtM0pLOTNZaVdKNFRVVEFtK2NDSWtmbXAwaWhhd1gyMHVrV085aWlyUHE4R0JNN2JpSkNzVE9sWUcxc0dhbG9IdWd2RkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg2Mzk5CWZpbGU6TWFnVFZfMS4wLjc3X3g2NC1zZXR1cC5leGUKaWh2ejZYOVhPVGRSNFN6anRDZXNaQkc2bzFKRGY5TExTaitCNFE4dGtRRXluWlFaM2JXUXZYZTdwNlN6OWlsZXV5K0duOFF3L0lFMjFiU2NPc0tMQ3c9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.77/MagTV_1.0.77_x64-setup.exe"
                                          }
                   }
 }
