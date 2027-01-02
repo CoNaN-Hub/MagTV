@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.77",
-    "notes":  "MagTV v1.0.77\n\n- 对齐 TapNow V2 Agent 模型弹层 hover 底色与圆角，改为 `accent` 语义（`#2e2e2e` 70% / 85%）。\n- 图片生成确认卡在未指派模型时动态显示清晰度选项，选中模型后带出该模型默认清晰度并可切换写入 `image_size`。\n- 统一节点引用解析：`@{node-id}`、`@{node-id:label}`、`{{node/node-id}}`、`{{node_id:node-id}}` 均可渲染为节点芯片。\n- Agent 生图自动连线同步支持上述节点引用，并合并工具提示词中的参考节点。\n- 消息 hover 蓝框不再包含顶部工具摘要；普通复制只复制正文并还原节点标题，复制为 Markdown 保留原文。\n- 生图提示词约束新增要求：直接描述具体画面与修改项，不使用“保守”“适度”等含糊措辞。",
-    "pub_date":  "2027-01-02T10:39:59Z",
+    "version":  "1.0.78",
+    "notes":  "MagTV v1.0.78\n\n- 修复消息体外层容器缺少宽度导致助手消息与生成确认卡被压成窄条、文字逐字竖排的问题。\n\nMagTV v1.0.77\n\n- 对齐 TapNow V2 Agent 模型弹层 hover 底色与圆角，改为 `accent` 语义（`#2e2e2e` 70% / 85%）。\n- 图片生成确认卡在未指派模型时动态显示清晰度选项，选中模型后带出该模型默认清晰度并可切换写入 `image_size`。\n- 统一节点引用解析：`@{node-id}`、`@{node-id:label}`、`{{node/node-id}}`、`{{node_id:node-id}}` 均可渲染为节点芯片。\n- Agent 生图自动连线同步支持上述节点引用，并合并工具提示词中的参考节点。\n- 消息 hover 蓝框不再包含顶部工具摘要；普通复制只复制正文并还原节点标题，复制为 Markdown 保留原文。\n- 生图提示词约束新增要求：直接描述具体画面与修改项，不使用“保守”“适度”等含糊措辞。",
+    "pub_date":  "2027-01-02T11:04:26Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVVhREttMDFrc1lEeEszL1ZtM0pLOTNZaVdKNFRVVEFtK2NDSWtmbXAwaWhhd1gyMHVrV085aWlyUHE4R0JNN2JpSkNzVE9sWUcxc0dhbG9IdWd2RkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg2Mzk5CWZpbGU6TWFnVFZfMS4wLjc3X3g2NC1zZXR1cC5leGUKaWh2ejZYOVhPVGRSNFN6anRDZXNaQkc2bzFKRGY5TExTaitCNFE4dGtRRXluWlFaM2JXUXZYZTdwNlN6OWlsZXV5K0duOFF3L0lFMjFiU2NPc0tMQ3c9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.77/MagTV_1.0.77_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVp5NnF5UWtST2JrcFFFZTF3MlA2MVljQjAxVTMwUm0wTUJ2ZFJRMUZCR0FVbkcxelYyMFIrR3lFKy9MakZtKzlYSE9kUjJJTzUyL3o1OW10MHdHZ0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg3ODY2CWZpbGU6TWFnVFZfMS4wLjc4X3g2NC1zZXR1cC5leGUKN1BIRCtvb1NaVUhVNWFzTHJZSk1vRElUZWY2VXJRRDhkeFZKOUlaemlTYU0xUk52YlNvdDhFcEFEYnV2dE10Z0ZGT2pjbkF1bkMzWDh4b0F3T1lEQ0E9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.78/MagTV_1.0.78_x64-setup.exe"
                                          }
                   }
 }
