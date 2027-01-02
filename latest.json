@@ -1,11 +1,11 @@
 {
-  "version": "1.0.73",
-  "notes": "MagTV v1.0.73\n\n- 模型选择弹窗在 TapNow V2 基础上加宽 40px 到 320px，与“选择模型”按钮的对齐方式保持不变，列表内容随宽度自适应。\n- 所有模型弹窗去掉家族分组头、折叠与家族分割线，同家族模型连续排列、不再分散。\n- 修复“你已停止本次回复”、延续会话与自动压缩提示两侧的渐隐线：此前渐变色类未生成导致线条不可见。\n- 停止提示与表情行的上下间距、消息 hover 操作栏间距按 TapNow V2 源码保持 16px 与 28px 槽位。",
-  "pub_date": "2027-01-02T02:14:35Z",
-  "platforms": {
-    "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.73/MagTV_1.0.73_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWRrODM1UDludGdBWXRxV2JLc3c0U3ZCaUFVdjg0elE0WWM2bUowWExUMzloYVFoVDk3MUNrMTU1dU1SNHE1UU53bGZiK2RJdnZHZFNUT0JqZUtDQVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU2MDc1CWZpbGU6TWFnVFZfMS4wLjczX3g2NC1zZXR1cC5leGUKR28ySDJsUk1tTTVreXFwaG9HdDlOOUw2cGJzQkV1Y1lhcy9SR1YxeHpyRzZEMzU4Tk9VWERiNGhiY3p1aGY3QUY5UGp3SlJvRGh0TjIwNHZsVUwwRHc9PQo="
-    }
-  }
+    "version":  "1.0.76",
+    "notes":  "MagTV v1.0.76\n\n- 对齐 TapNow V2 生成确认卡协议：请求字段改为 `request_json.model` 与 `references[]`，兼容读取旧卡片。\n- 参考节点改为仅取自当前消息显式引用与上下文，不再隐式混入画布选中节点或最近消息。\n- 生成确认模式按会话持久化，切换后在新消息与重开面板时保持一致。\n- 生图工具补齐 `quality` 参数，视频工具补齐 `generateAudio` 参数，确认卡与底层请求同步传递。",
+    "pub_date":  "2027-01-02T09:07:47Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWZzM3JvYmg5NW42ejl1TGpHWVB3Ump5QjVPNzAzNHpoK09WV3dRVG9vci91R1d6ZHpmaHppdnRBdG4xemhFN1BCUnMrMGNPekVUeW02UWJ3SDhlUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwODY3CWZpbGU6TWFnVFZfMS4wLjc2X3g2NC1zZXR1cC5leGUKQ2l2WlVZb3JrVXJnNlBKcEVibGdmRWxzSDRYMWlOZitPTU9IODZQZ05VU21ONllzZnZYRGs0NEcwUW5hV1JxbDA3cFNrTVNKS0lnUWNCR3pIdGlEQkE9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.76/MagTV_1.0.76_x64-setup.exe"
+                                         }
+                  }
 }
