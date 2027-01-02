@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.80",
-    "notes":  "MagTV v1.0.80\n\n- 移除生成确认卡右下角的参考图缩略图。\n- 生成参数行改为“模型 + 其余参数组”自适应布局：模型名完整不截断，空间不足时比例/分辨率/数量整体换行。\n\nMagTV v1.0.79\n\n- 修复生成确认卡“参考图”缩略图只显示占位图标的问题，改为按真实图片节点字段解析并显示缩略图。\n\nMagTV v1.0.78\n\n- 修复消息体外层容器缺少宽度导致助手消息与生成确认卡被压成窄条、文字逐字竖排的问题。\n\nMagTV v1.0.77\n\n- 对齐 TapNow V2 Agent 模型弹层 hover 底色与圆角，改为 `accent` 语义（`#2e2e2e` 70% / 85%）。\n- 图片生成确认卡在未指派模型时动态显示清晰度选项，选中模型后带出该模型默认清晰度并可切换写入 `image_size`。\n- 统一节点引用解析：`@{node-id}`、`@{node-id:label}`、`{{node/node-id}}`、`{{node_id:node-id}}` 均可渲染为节点芯片。\n- Agent 生图自动连线同步支持上述节点引用，并合并工具提示词中的参考节点。\n- 消息 hover 蓝框不再包含顶部工具摘要；普通复制只复制正文并还原节点标题，复制为 Markdown 保留原文。\n- 生图提示词约束新增要求：直接描述具体画面与修改项，不使用“保守”“适度”等含糊措辞。",
-    "pub_date":  "2027-01-02T11:52:17Z",
+    "version":  "1.0.81",
+    "notes":  "MagTV v1.0.81\n\n- 修复首页“新建项目”将 React 鼠标事件误写入 collectionId，导致 IndexedDB 克隆失败、无法创建项目的问题。\n- Agent 面板宽度改为按 TP v2 源码恢复 `canvas-chat-width`：最小 360px、默认 480px、最大视口 48%，窗口缩放只钳制当前宽度。\n- 首页“发一句就开始”入口按 TP 的 `starterWideAgentPanel` 行为使用 48% 视口宽度，拖拽后保存用户宽度。\n- 核对窗口比例与“应用窗口大小”设置：它们只影响可用视口宽度，不会改写 Agent 面板的 360px 最小值和 480px 默认值。\n\nMagTV v1.0.80\n\n- 移除生成确认卡右下角的参考图缩略图。\n- 生成参数行改为“模型 + 其余参数组”自适应布局：模型名完整不截断，空间不足时比例/分辨率/数量整体换行。\n\nMagTV v1.0.79\n\n- 修复生成确认卡“参考图”缩略图只显示占位图标的问题，改为按真实图片节点字段解析并显示缩略图。\n\nMagTV v1.0.78\n\n- 修复消息体外层容器缺少宽度导致助手消息与生成确认卡被压成窄条、文字逐字竖排的问题。\n\nMagTV v1.0.77\n\n- 对齐 TapNow V2 Agent 模型弹层 hover 底色与圆角，改为 `accent` 语义（`#2e2e2e` 70% / 85%）。\n- 图片生成确认卡在未指派模型时动态显示清晰度选项，选中模型后带出该模型默认清晰度并可切换写入 `image_size`。\n- 统一节点引用解析：`@{node-id}`、`@{node-id:label}`、`{{node/node-id}}`、`{{node_id:node-id}}` 均可渲染为节点芯片。\n- Agent 生图自动连线同步支持上述节点引用，并合并工具提示词中的参考节点。\n- 消息 hover 蓝框不再包含顶部工具摘要；普通复制只复制正文并还原节点标题，复制为 Markdown 保留原文。\n- 生图提示词约束新增要求：直接描述具体画面与修改项，不使用“保守”“适度”等含糊措辞。",
+    "pub_date":  "2027-01-02T12:44:45Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVJxQ3dZRzJueWw5Z0VTb1ZxdjJuWTRqNTJHaXhQaFJOcStLY1dEMjQ0WUt6YS80djJZNmJQbWg5bVBoUU9VRDlOTkxTcllkQ2Q1eGw4bVYybGM4RndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkwNzM3CWZpbGU6TWFnVFZfMS4wLjgwX3g2NC1zZXR1cC5leGUKOWJYTlliSFhXbW1ROTloZ0prVlJFZTkrMXFOWXdSZ3lIeGdnSlozbllEMXRVaVFySzhkdjllOWw1U09ySjV4U21zYVpubzN5WFVnd0VicVlmTGpxRFE9PQo=",
-                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.80/MagTV_1.0.80_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbVM4bGlCcFVpNGVwamlGT21xTmRYc2VUZUNMU3pSNlZadkUxQjNzajR1VzRUTEpMaGlyYStOeHVKc3BTb0UwU00yVEpkWVpKM3pHQkJhdXI2M3YyblFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkzODg1CWZpbGU6TWFnVFZfMS4wLjgxX3g2NC1zZXR1cC5leGUKRkl2eHMwd0J5NngxaXZxR0NSWVA0OG54ampSeVY1Z1NiaXFJKzdmWkNOcHNEbTBaVzlPWWtiRG9XRWhvN0VLdnBYcS94THFPSUhNS293QUJGNkNoQWc9PQo=",
+                                             "url":  "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.81/MagTV_1.0.81_x64-setup.exe"
                                          }
                   }
 }
