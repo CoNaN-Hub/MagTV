@@ -1,11 +1,11 @@
 {
-  "version": "1.0.72",
-  "notes": "MagTV v1.0.72\n\n- 模型选择弹窗移除选中对号，模型行恢复与 TapNow V2 一致的左右对称内边距。\n- 模型图标与文字的左缘间距、行内 gap 保持与 TapNow V2 一致，不再为对号预留右侧槽位。\n- “你已停止本次回复”分隔线移到消息气泡外侧，横线占满整行，上下间距改为 16px，与 TapNow V2 一致。\n- 消息操作栏与表情行沿用固定 28px 槽位，不悬浮时已预留完整间距，悬浮时不跳动。",
-  "pub_date": "2027-01-01T11:12:01Z",
+  "version": "1.0.73",
+  "notes": "MagTV v1.0.73\n\n- 模型选择弹窗在 TapNow V2 基础上加宽 40px 到 320px，与“选择模型”按钮的对齐方式保持不变，列表内容随宽度自适应。\n- 所有模型弹窗去掉家族分组头、折叠与家族分割线，同家族模型连续排列、不再分散。\n- 修复“你已停止本次回复”、延续会话与自动压缩提示两侧的渐隐线：此前渐变色类未生成导致线条不可见。\n- 停止提示与表情行的上下间距、消息 hover 操作栏间距按 TapNow V2 源码保持 16px 与 28px 槽位。",
+  "pub_date": "2027-01-02T02:14:35Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.72/MagTV_1.0.72_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWZ0ZjRmV1FVa0JYR1BWaGxDNzZxTjFsWlVTdlcrblZrc0U4QU81cFpzdlRCT3VqUFNVSTVRQmVsMUpWTVNPQ0VhU05FdVpsMzhiUTdtU1p3TzVqaHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAxOTIxCWZpbGU6TWFnVFZfMS4wLjcyX3g2NC1zZXR1cC5leGUKdzZnakFqWGRTZ0FrRzhvbEtFWnlxNHpITndlckVhSUZJMGFiUmlXaGxKRXdKZHpHYUsrY2Jsb3NNWk5LT1RXTjBVUlcrdEYybEhyeDJ4QkdwSnIzQ0E9PQo="
+      "url": "https://gh-proxy.org/https://github.com/CoNaN-Hub/MagTV/releases/download/v1.0.73/MagTV_1.0.73_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSkMxZmNlRGtZbWRrODM1UDludGdBWXRxV2JLc3c0U3ZCaUFVdjg0elE0WWM2bUowWExUMzloYVFoVDk3MUNrMTU1dU1SNHE1UU53bGZiK2RJdnZHZFNUT0JqZUtDQVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU2MDc1CWZpbGU6TWFnVFZfMS4wLjczX3g2NC1zZXR1cC5leGUKR28ySDJsUk1tTTVreXFwaG9HdDlOOUw2cGJzQkV1Y1lhcy9SR1YxeHpyRzZEMzU4Tk9VWERiNGhiY3p1aGY3QUY5UGp3SlJvRGh0TjIwNHZsVUwwRHc9PQo="
     }
   }
 }
